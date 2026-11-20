@@ -1,0 +1,6 @@
+[autofit] vegas it0: cda=0.750 cl=4.600 lap=95.72s vtop=330.9 (f1=-17.7) tier[all] f2=+5.8
+[autofit] vegas it1: cda=0.641 cl=4.200 lap=95.31s vtop=345.4 (f1=-3.2) tier[all] f2=+4.5
+[autofit] vegas it2: cda=0.618 cl=3.400 lap=96.74s vtop=348.6 (f1=-0.0) tier[all] f2=+4.0
+[autofit] vegas it3: cda=0.618 cl=3.000 lap=97.64s vtop=348.4 (f1=-0.2) tier[all] f2=+2.6
+[autofit] vegas: converged=True cda=0.618 cl=3.000 lap=97.64s  low-speed residual median=+0.9 (reported, not fitted)
+[autofit] wrote D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\autofit_vegas.json

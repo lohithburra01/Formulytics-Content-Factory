@@ -1,0 +1,10 @@
+[load] outer=2000 pts, inner=2000 pts
+[telemetry] 2773 samples, lap_time=92.379s, v=[85,346] km/h, soc=yes, mode=yes
+[kerbs] outer=579 corner zones, inner=576 corner zones
+[corridor.iqp] widths: right=[5.49,6.61]  left=[5.49,6.61]
+[raceline] loaded precomputed: 3063 pts, track_length=6128 m
+[align] synthetic CSV detected — alignment skipped
+[diag] raceline X[-1069,922] Y[-632,526]
+[diag] visual   X[-1078,925] Y[-635,530]
+[render] 2772 frames at 30fps (92.38s)
+[camera] 2772 frames -> cache/vegas/cam.json (no video written)

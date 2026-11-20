@@ -1,0 +1,1280 @@
+﻿=== 1. Camera export (no video) ===
+[load] outer=2000 pts, inner=2000 pts
+[telemetry] 2734 samples, lap_time=91.092s, v=[86,346] km/h, soc=yes, mode=yes
+[kerbs] outer=579 corner zones, inner=576 corner zones
+[corridor.iqp] widths: right=[5.49,6.61]  left=[5.49,6.61]
+[raceline] loaded precomputed: 3060 pts, track_length=6108 m
+[align] synthetic CSV detected — alignment skipped
+[diag] raceline X[-1069,922] Y[-632,527]
+[diag] visual   X[-1078,925] Y[-635,530]
+[render] 2733 frames at 30fps (91.09s)
+[camera] 2733 frames -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\cam.json (no video written)
+=== 2. Blender: 3D Sphere frames ===
+[landmark] 171 frames to render
+Blender 4.5.5 LTS (hash 836beaaf597a built 2025-11-18 01:33:26)
+Fra:1 Mem:103.91M (Peak 136.37M) | Time:00:01.25 | Rendering 1 / 64 samples
+Fra:1 Mem:103.91M (Peak 136.37M) | Time:00:01.27 | Rendering 25 / 64 samples
+Fra:1 Mem:103.91M (Peak 136.37M) | Time:00:01.29 | Rendering 50 / 64 samples
+Fra:1 Mem:103.91M (Peak 136.37M) | Time:00:01.30 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00823.png'
+Time: 00:01.47 (Saving: 00:00.13)
+
+[landmark] 1/171 (frame 823)
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00824.png'
+Time: 00:00.26 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00825.png'
+Time: 00:00.24 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00826.png'
+Time: 00:00.24 (Saving: 00:00.07)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00827.png'
+Time: 00:00.24 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00828.png'
+Time: 00:00.24 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00829.png'
+Time: 00:00.24 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00830.png'
+Time: 00:00.25 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00831.png'
+Time: 00:00.25 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00832.png'
+Time: 00:00.26 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00833.png'
+Time: 00:00.25 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00834.png'
+Time: 00:00.26 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00835.png'
+Time: 00:00.27 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00836.png'
+Time: 00:00.27 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00837.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00838.png'
+Time: 00:00.28 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00839.png'
+Time: 00:00.30 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00840.png'
+Time: 00:00.30 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00841.png'
+Time: 00:00.31 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00842.png'
+Time: 00:00.31 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00843.png'
+Time: 00:00.31 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00844.png'
+Time: 00:00.32 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00845.png'
+Time: 00:00.32 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00846.png'
+Time: 00:00.33 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00847.png'
+Time: 00:00.33 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00848.png'
+Time: 00:00.34 (Saving: 00:00.11)
+
+[landmark] 26/171 (frame 848)
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00849.png'
+Time: 00:00.36 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.06 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00850.png'
+Time: 00:00.35 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00851.png'
+Time: 00:00.36 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00852.png'
+Time: 00:00.35 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00853.png'
+Time: 00:00.35 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00854.png'
+Time: 00:00.36 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00855.png'
+Time: 00:00.39 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00856.png'
+Time: 00:00.37 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.23 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00857.png'
+Time: 00:00.37 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.23 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00858.png'
+Time: 00:00.39 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.24 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00859.png'
+Time: 00:00.40 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.24 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00860.png'
+Time: 00:00.39 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.24 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00861.png'
+Time: 00:00.39 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00862.png'
+Time: 00:00.40 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00863.png'
+Time: 00:00.41 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00864.png'
+Time: 00:00.40 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00865.png'
+Time: 00:00.42 (Saving: 00:00.14)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.26 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00866.png'
+Time: 00:00.42 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.26 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00867.png'
+Time: 00:00.42 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.26 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00868.png'
+Time: 00:00.42 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.27 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00869.png'
+Time: 00:00.42 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.27 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00870.png'
+Time: 00:00.43 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.27 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00871.png'
+Time: 00:00.43 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.27 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00872.png'
+Time: 00:00.43 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.27 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00873.png'
+Time: 00:00.43 (Saving: 00:00.12)
+
+[landmark] 51/171 (frame 873)
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.27 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00874.png'
+Time: 00:00.42 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.27 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00875.png'
+Time: 00:00.43 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.27 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00876.png'
+Time: 00:00.43 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.27 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00877.png'
+Time: 00:00.42 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.26 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00878.png'
+Time: 00:00.44 (Saving: 00:00.15)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.27 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00879.png'
+Time: 00:00.42 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.26 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00880.png'
+Time: 00:00.40 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.26 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00881.png'
+Time: 00:00.41 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00882.png'
+Time: 00:00.42 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00883.png'
+Time: 00:00.41 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00884.png'
+Time: 00:00.40 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00885.png'
+Time: 00:00.40 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00886.png'
+Time: 00:00.40 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00887.png'
+Time: 00:00.39 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00888.png'
+Time: 00:00.39 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.25 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00889.png'
+Time: 00:00.39 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.24 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00890.png'
+Time: 00:00.40 (Saving: 00:00.13)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.06 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.26 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00891.png'
+Time: 00:00.40 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.24 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00892.png'
+Time: 00:00.38 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.24 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00893.png'
+Time: 00:00.38 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.24 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00894.png'
+Time: 00:00.38 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.23 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00895.png'
+Time: 00:00.38 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.23 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00896.png'
+Time: 00:00.37 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.23 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00897.png'
+Time: 00:00.38 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.23 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00898.png'
+Time: 00:00.37 (Saving: 00:00.11)
+
+[landmark] 76/171 (frame 898)
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.23 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00899.png'
+Time: 00:00.37 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.23 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00900.png'
+Time: 00:00.36 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.23 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00901.png'
+Time: 00:00.37 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.22 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00902.png'
+Time: 00:00.36 (Saving: 00:00.12)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00903.png'
+Time: 00:00.36 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00904.png'
+Time: 00:00.35 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00905.png'
+Time: 00:00.35 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.21 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00906.png'
+Time: 00:00.36 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.07 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.23 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00907.png'
+Time: 00:00.36 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00908.png'
+Time: 00:00.34 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00909.png'
+Time: 00:00.34 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00910.png'
+Time: 00:00.34 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.20 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00911.png'
+Time: 00:00.34 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00912.png'
+Time: 00:00.33 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00913.png'
+Time: 00:00.33 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00914.png'
+Time: 00:00.33 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00915.png'
+Time: 00:00.33 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00916.png'
+Time: 00:00.34 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00917.png'
+Time: 00:00.32 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00918.png'
+Time: 00:00.32 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00919.png'
+Time: 00:00.32 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.19 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00920.png'
+Time: 00:00.33 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00921.png'
+Time: 00:00.31 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00922.png'
+Time: 00:00.32 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00923.png'
+Time: 00:00.31 (Saving: 00:00.10)
+
+[landmark] 101/171 (frame 923)
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00924.png'
+Time: 00:00.32 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00925.png'
+Time: 00:00.32 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00926.png'
+Time: 00:00.31 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00927.png'
+Time: 00:00.31 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00928.png'
+Time: 00:00.31 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00929.png'
+Time: 00:00.31 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00930.png'
+Time: 00:00.30 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00931.png'
+Time: 00:00.30 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00932.png'
+Time: 00:00.29 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00933.png'
+Time: 00:00.30 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00934.png'
+Time: 00:00.29 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00935.png'
+Time: 00:00.29 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00936.png'
+Time: 00:00.29 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00937.png'
+Time: 00:00.30 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00938.png'
+Time: 00:00.29 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00939.png'
+Time: 00:00.29 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00940.png'
+Time: 00:00.29 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00941.png'
+Time: 00:00.30 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00942.png'
+Time: 00:00.29 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00943.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00944.png'
+Time: 00:00.30 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00945.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00946.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00947.png'
+Time: 00:00.29 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00948.png'
+Time: 00:00.30 (Saving: 00:00.11)
+
+[landmark] 126/171 (frame 948)
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00949.png'
+Time: 00:00.30 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00950.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00951.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00952.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00953.png'
+Time: 00:00.28 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00954.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00955.png'
+Time: 00:00.28 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00956.png'
+Time: 00:00.29 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00957.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00958.png'
+Time: 00:00.29 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00959.png'
+Time: 00:00.28 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00960.png'
+Time: 00:00.28 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00961.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.06 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.10 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.17 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00962.png'
+Time: 00:00.30 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00963.png'
+Time: 00:00.28 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00964.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.16 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00965.png'
+Time: 00:00.28 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00966.png'
+Time: 00:00.29 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00967.png'
+Time: 00:00.28 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00968.png'
+Time: 00:00.28 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.07 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.18 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00969.png'
+Time: 00:00.32 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00970.png'
+Time: 00:00.28 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.09 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00971.png'
+Time: 00:00.29 (Saving: 00:00.11)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.15 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00972.png'
+Time: 00:00.27 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00973.png'
+Time: 00:00.27 (Saving: 00:00.09)
+
+[landmark] 151/171 (frame 973)
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00974.png'
+Time: 00:00.27 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00975.png'
+Time: 00:00.26 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00976.png'
+Time: 00:00.27 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00977.png'
+Time: 00:00.28 (Saving: 00:00.10)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00978.png'
+Time: 00:00.26 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00979.png'
+Time: 00:00.26 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.12 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.14 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00980.png'
+Time: 00:00.25 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00981.png'
+Time: 00:00.25 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00982.png'
+Time: 00:00.24 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00983.png'
+Time: 00:00.25 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00984.png'
+Time: 00:00.25 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00985.png'
+Time: 00:00.26 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00986.png'
+Time: 00:00.25 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00987.png'
+Time: 00:00.25 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00988.png'
+Time: 00:00.24 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00989.png'
+Time: 00:00.24 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00990.png'
+Time: 00:00.24 (Saving: 00:00.08)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00991.png'
+Time: 00:00.24 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.05 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00992.png'
+Time: 00:00.24 (Saving: 00:00.09)
+
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.04 | Rendering 1 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.08 | Rendering 25 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.11 | Rendering 50 / 64 samples
+Fra:1 Mem:104.23M (Peak 104.23M) | Time:00:00.13 | Rendering 64 / 64 samples
+Saved: 'D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames\frame_00993.png'
+Time: 00:00.24 (Saving: 00:00.07)
+
+[landmark] done -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames
+
+Blender quit
+=== 3. Render with the Sphere composited ===
+[load] outer=2000 pts, inner=2000 pts
+[telemetry] 2734 samples, lap_time=91.092s, v=[86,346] km/h, soc=yes, mode=yes
+[kerbs] outer=579 corner zones, inner=576 corner zones
+[corridor.iqp] widths: right=[5.49,6.61]  left=[5.49,6.61]
+[raceline] loaded precomputed: 3060 pts, track_length=6108 m
+[align] synthetic CSV detected — alignment skipped
+[diag] raceline X[-1069,922] Y[-632,527]
+[diag] visual   X[-1078,925] Y[-635,530]
+[render] 2733 frames at 30fps (91.09s)
+[landmark] 171 frames from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames (hc 400.0 m)
+  frame 60/2733
+  frame 120/2733
+  frame 180/2733
+  frame 240/2733
+  frame 300/2733
+  frame 360/2733
+  frame 420/2733
+  frame 480/2733
+  frame 540/2733
+  frame 600/2733
+  frame 660/2733
+  frame 720/2733
+  frame 780/2733
+  frame 840/2733
+  frame 900/2733
+  frame 960/2733
+  frame 1020/2733
+  frame 1080/2733
+  frame 1140/2733
+  frame 1200/2733
+  frame 1260/2733
+  frame 1320/2733
+  frame 1380/2733
+  frame 1440/2733
+  frame 1500/2733
+  frame 1560/2733
+  frame 1620/2733
+  frame 1680/2733
+  frame 1740/2733
+  frame 1800/2733
+  frame 1860/2733
+  frame 1920/2733
+  frame 1980/2733
+  frame 2040/2733
+  frame 2100/2733
+  frame 2160/2733
+  frame 2220/2733
+  frame 2280/2733
+  frame 2340/2733
+  frame 2400/2733
+  frame 2460/2733
+  frame 2520/2733
+  frame 2580/2733
+  frame 2640/2733
+  frame 2700/2733
+  frame 2733/2733
+[render] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\las_vegas_grand_prix_2026_optimal_lap.mp4
+Done. -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\las_vegas_grand_prix_2026_optimal_lap.mp4
