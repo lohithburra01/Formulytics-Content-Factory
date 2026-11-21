@@ -1,0 +1,95 @@
+{
+ "track": "vegas",
+ "cda": 0.6178,
+ "cl": 3.0,
+ "rho": 1.1537,
+ "iters": 4,
+ "converged": true,
+ "rail_ok": true,
+ "lap_rail_s": 93.321,
+ "top_err_kmh": -0.22,
+ "hs_median_err_kmh": 2.65,
+ "cl_tier": "all",
+ "ls_median_err_kmh": 0.91,
+ "lap_s": 97.636,
+ "n_boundary_backoffs": 0,
+ "targets": "predicted_vegas.json",
+ "csv": "cache/autofit_vegas_sim.csv",
+ "corners": [
+  {
+   "s_frac": 0.04958,
+   "v25": 112.0,
+   "v26_target": 106.9,
+   "sim_v": 107.8,
+   "err": 0.9
+  },
+  {
+   "s_frac": 0.24941,
+   "v25": 110.0,
+   "v26_target": 105.1,
+   "sim_v": 101.2,
+   "err": -3.9
+  },
+  {
+   "s_frac": 0.32856,
+   "v25": 93.0,
+   "v26_target": 89.5,
+   "sim_v": 99.4,
+   "err": 9.9
+  },
+  {
+   "s_frac": 0.33603,
+   "v25": 99.0,
+   "v26_target": 95.0,
+   "sim_v": 99.4,
+   "err": 4.4
+  },
+  {
+   "s_frac": 0.35506,
+   "v25": 89.0,
+   "v26_target": 85.7,
+   "sim_v": 72.3,
+   "err": -13.4
+  },
+  {
+   "s_frac": 0.51661,
+   "v25": 97.0,
+   "v26_target": 93.1,
+   "sim_v": 97.5,
+   "err": 4.4
+  },
+  {
+   "s_frac": 0.83367,
+   "v25": 90.0,
+   "v26_target": 86.7,
+   "sim_v": 87.5,
+   "err": 0.8
+  }
+ ],
+ "history": [
+  {
+   "cda": 0.75,
+   "cl": 4.6,
+   "f1": -17.69,
+   "f2": 5.81
+  },
+  {
+   "cda": 0.6415,
+   "cl": 4.2,
+   "f1": -3.16,
+   "f2": 4.5
+  },
+  {
+   "cda": 0.6179,
+   "cl": 3.4,
+   "f1": -0.01,
+   "f2": 3.96
+  },
+  {
+   "cda": 0.6178,
+   "cl": 3.0,
+   "f1": -0.22,
+   "f2": 2.65
+  }
+ ]
+}

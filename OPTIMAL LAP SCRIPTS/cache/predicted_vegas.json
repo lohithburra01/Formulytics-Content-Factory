@@ -1,0 +1,59 @@
+{
+ "track": "vegas",
+ "rho": 1.1537,
+ "t25_s": 92.521,
+ "lap_band_s": [
+  93.261,
+  97.679
+ ],
+ "vtop_target_kmh": 348.6,
+ "corners": [
+  {
+   "s_m": 306.5,
+   "s_frac": 0.04958,
+   "v25_kmh": 112.0,
+   "v26_target_kmh": 106.9
+  },
+  {
+   "s_m": 1542.1,
+   "s_frac": 0.24941,
+   "v25_kmh": 110.0,
+   "v26_target_kmh": 105.1
+  },
+  {
+   "s_m": 2031.5,
+   "s_frac": 0.32856,
+   "v25_kmh": 93.0,
+   "v26_target_kmh": 89.5
+  },
+  {
+   "s_m": 2077.7,
+   "s_frac": 0.33603,
+   "v25_kmh": 99.0,
+   "v26_target_kmh": 95.0
+  },
+  {
+   "s_m": 2195.4,
+   "s_frac": 0.35506,
+   "v25_kmh": 89.0,
+   "v26_target_kmh": 85.7
+  },
+  {
+   "s_m": 3194.2,
+   "s_frac": 0.51661,
+   "v25_kmh": 97.0,
+   "v26_target_kmh": 93.1
+  },
+  {
+   "s_m": 5154.7,
+   "s_frac": 0.83367,
+   "v25_kmh": 90.0,
+   "v26_target_kmh": 86.7
+  }
+ ],
+ "cda0": 0.75,
+ "cl0": 4.6,
+ "ref_used": "2025_q",
+ "transfer": "transfer_2026.json",
+ "warnings": []
+}

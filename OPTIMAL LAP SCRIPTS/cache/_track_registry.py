@@ -172,6 +172,18 @@ TRACKS: dict[str, dict] = {
         # ~785 m ASL (Sao Paulo): rho_isa ~1.135.
         altitude_m=785.0, length_m=4309.0,
     ),
+    "vegas": dict(
+        # 2023_Las_Vegas_street_circuit.svg (user, 2026-11-19): stroked centreline drawn TWICE -> parse copy
+        # cache/vegas/vegas_parse.svg keeps loop 1 (closes exactly). 5.2 seg/turn GOOD. ANTICLOCKWISE, not
+        # mirrored, S/F from 2024 Q position shape fit (cache/vegas/_sf_procrustes.py, rms 33 m).
+        outline=_p("F1_Pipeline_Assets/tracks/las_vegas_grand_prix_mirror_outline.json"),  # MIRRORED (x -> -x)
+        # 2025 Q was WET (NOR 1:47.934) -> dry 2024 Q pole RUS 1:32.312 (OpenF1 9640) stands in as the ref.
+        csv25=_p("F1_Pipeline_Assets/exports/reference_2024_vegas_q.csv"),
+        csv26=None,
+        kind26=None, country="United States", circuit="Las Vegas",
+        # ~620 m ASL: rho_isa ~1.154. Street circuit (walls) -> wall-safe inset.
+        altitude_m=620.0, length_m=6201.0, inset=1.0,
+    ),
 }
 
 
