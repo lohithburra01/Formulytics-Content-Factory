@@ -106,6 +106,9 @@ TAGLINE_DY        = 50
 JETS              = None     # optional aircraft flyovers (--flights); None = unchanged
 FENCE_M           = None     # optional barbed-wire fence offset from the road edges (--fence); None = unchanged
 MAX_SECONDS       = None     # optional render cut-off for previews (--max-seconds)
+EXPORT_CAMERA     = None     # --export-camera PATH: write per-frame camera JSON for Blender, render nothing
+LANDMARK_FRAMES   = None     # --landmark-frames DIR: composite Blender RGBA landmark frames; None = unchanged
+OUTLINE_PATH      = None     # set from --outline (recorded in the camera export)
 TITLE_Y_1         = 320
 TITLE_Y_2         = 400
 CAMERA_Y_FRAC     = 0.45
@@ -946,8 +949,6 @@ def render_video(outer, inner, raceline, ver_t, ver_d, ver_v_ms, lap_time,
         print("[elev] json has no 'stations' — 3D flyover disabled", file=sys.stderr)
         elev = None
 
-    fourcc = cv2.VideoWriter_fourcc(*'mp4v')
-    out = cv2.VideoWriter(out_path, fourcc, fps, (WIDTH, HEIGHT))
 
     # Pre-compute raceline arc-length grid for d -> position interp.
     rl = raceline
@@ -966,6 +967,27 @@ def render_video(outer, inner, raceline, ver_t, ver_d, ver_v_ms, lap_time,
         frac = 0.0 if seg_len <= 0 else (s_mod - rl_arc[idx]) / seg_len
         a = rl[idx]; b = rl[(idx + 1) % len(rl)]
         return a + frac * (b - a)
+
+    if EXPORT_CAMERA is not None:
+        # Camera = car position each frame (same t clamp / interp / arc mapping as the loop below).
+        import landmark_camera
+        cams = []
+        for f in range(total_frames):
+            t = min(f / fps, float(ver_t[-1]))
+            p = pos_at_arc(float(np.interp(t, ver_t, ver_d)) * arc_scale)
+            cams.append((float(p[0]), float(p[1])))
+        landmark_camera.export_cameras(EXPORT_CAMERA, cams, cam_scale, WIDTH, HEIGHT, CAMERA_Y_FRAC, fps,
+                                       OUTLINE_PATH)
+        print(f"[camera] {total_frames} frames -> {EXPORT_CAMERA} (no video written)")
+        return
+
+    landmarks = None
+    if LANDMARK_FRAMES is not None:
+        import landmark_overlay
+        landmarks = landmark_overlay.load(LANDMARK_FRAMES, fps, total_frames)
+
+    fourcc = cv2.VideoWriter_fourcc(*'mp4v')
+    out = cv2.VideoWriter(out_path, fourcc, fps, (WIDTH, HEIGHT))
 
     trail = []  # list of (x, y, v_ms) in world coords
 
@@ -1023,6 +1045,10 @@ def render_video(outer, inner, raceline, ver_t, ver_d, ver_v_ms, lap_time,
                 x1, y1 = w2s((p1[0], p1[1]), cam_x, cam_y)
                 cv2.line(frame, (x0, y0), (x1, y1), col,
                          thickness=TRAIL_THICKNESS, lineType=cv2.LINE_AA)
+
+        # 3D landmarks (Blender RGBA frames): above road/line/trail, below the dot and HUD
+        if landmarks is not None:
+            landmarks.apply(frame, f)
 
         # Dot
         sx, sy = w2s(pos, cam_x, cam_y)
@@ -1160,6 +1186,8 @@ def main():
     ap.add_argument("--title", default=None, help="Title line 1 (default: THE OPTIMAL LAP)")
     ap.add_argument("--fence", type=float, default=None, help="Barbed-wire fence this many metres outside both road edges")
     ap.add_argument("--max-seconds", type=float, default=None, help="Preview: stop rendering after this many seconds")
+    ap.add_argument("--export-camera", default=None, help="Write per-frame camera JSON for blender/landmark_render.py; no video")
+    ap.add_argument("--landmark-frames", default=None, help="Dir of Blender RGBA landmark frames (manifest.json) to composite")
     ap.add_argument("--tagline", default=None, help="Optional 3rd title line under the track name")
     ap.add_argument("--flights", default=None, help="Aircraft flyovers 'b2|sr71|vic:t0,dur,x0,y0,x1,y1;...' - see jet_overlay.py")
     ap.add_argument("--out", default=None, help="Output MP4 path")
@@ -1262,6 +1290,9 @@ def main():
         globals()["FENCE_M"] = args.fence
     if args.max_seconds is not None:
         globals()["MAX_SECONDS"] = args.max_seconds
+    globals()["OUTLINE_PATH"] = args.outline
+    globals()["EXPORT_CAMERA"] = args.export_camera
+    globals()["LANDMARK_FRAMES"] = args.landmark_frames
     if args.tagline:
         globals()["TAGLINE"] = args.tagline.upper()
     if args.flights:
