@@ -1,3 +1,21 @@
+# >>> LAS VEGAS 2026 + 3D SPHERE (2026-11-19/20) <<<
+- 2026-11-21: optimal-lap label changed to 1:32.684 (label only; backup cache/vegas/optimal_lap_label91125_backup.mp4). Real Q: ANT 1:33.893, VER 1:34.151.
+- 2026-11-21 LAP COMPARISON ANT vs VER Q rendered WITH Sphere + per-driver lines: LAP COMPARISON/las_vegas_grand_prix_2026_q_ANT_vs_VER.mp4 (2824 fr, zoom 40; old = _v1.mp4).
+  Fixed hifi_delta_v2.py (_drivers self-recursion + F1IH car_data call on OpenF1 sessions, both from the 11-07 F1IH fallback edit).
+  New recipe F1_Pipeline_Assets/tracks/las_vegas_grand_prix_lapcomp.json (exact v2 optimiser cmd + env). optimal_x_quali.py: --export-camera / --landmark-frames (camera = P1 car).
+  Steps: --export-camera cache/vegas/lapcomp_cam.json -> blender landmark_render.py --out cache/vegas/lapcomp_sphere_frames -> --landmark-frames. NOT committed.
+- RENDERED v2 2026-11-20: las_vegas_grand_prix_2026_optimal_lap.mp4 (2733 fr, 91.1 s, zoom 28, label 1:31.125 = sim, NO elevation panel). make_vegas_2026_lap.bat.
+  Line v2 = apex-touch optimiser (cache/bahrain/_opt_line_2026.py --apex-w 1.5 --margin 0.3) on smoothed centreline base (austin/_centre_base.py sigma 14),
+  apex gaps 1.3-2 m -> 0.5-0.8 m, Rmin 18.5, GRIP_MAP refit (_fit_grip_map_v2.py). v1 files backed up cache/vegas/*_v1_backup. User approved.
+- SVG 2023_Las_Vegas_street_circuit.svg draws the loop TWICE -> parse copy cache/vegas/vegas_parse.svg (loop 1). 6201 m, 15 m wide, R>=9, ANTICLOCKWISE (mirrored sim).
+  S/F + direction from 2024 Q position SHAPE fit (cache/vegas/_sf_procrustes.py, rms 33 m) - seconds, not 4 full sims.
+- Ref = DRY 2024 Q RUS 1:32.312 (2025 Q wet). Autofit degenerate (CL->3.0 floor, no hs corners) -> overridden cda 0.641 cl 4.2 + GRIP_MAP. Sim 92.379 ~ transfer predicts ~95.1: likely fast.
+  2026 FP1/FP2 WET (FP2 best RUS 1:47.272) -> no dry check. Q real result not yet compared.
+- 3D Sphere: landmark_camera.py (perspective cam, z=0 == w2s, tracking <0.05 px), blender/landmark_render.py (Blender 4.5, --style face|eyeball, face tex blender/make_face_texture.py),
+  landmark_overlay.py, raceline_video --export-camera/--landmark-frames. Sphere centre (-492.9,422.4) from SVG infield. Face = top-down physical (forehead to disc centre), aims 120 m above car.
+  Tests: tests/test_landmark_*.py 18 pass. Spec/plan docs/superpowers/{specs,plans}/2026-11-20-vegas-sphere-3d*. NOT committed.
+- OPEN (user said leave as is): at zoom 28 only a sliver of the 157 m ball shows; HUD overlaps it. Options: zoom-out in Sphere section / smaller Sphere. Next: 2 more Vegas landmarks.
+
 # >>> SAO PAULO 2026 Q LAP COMPARISON NOR vs RUS (2026-11-07/08) <<<
 - make_lap_comparison.bat (optimal_x_quali.py): BRAZIL / 2026 / Q / TOP2 / zoom 24. Q3: NOR 1:27.470 (lap 23) vs RUS 1:27.674 (lap 21). NOT RENDERED yet.
 - PENDING USER CHOICE: no sao_paulo_grand_prix_lapcomp.json -> both cars share the shipped line. Option: build the recipe (per-car
