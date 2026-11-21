@@ -137,8 +137,10 @@ def shifted_heat(t, deg):
 
 # ------------------------------------------------------------------ render
 def render(traces, outline_path, line_paths, out_path, title1, title2, zoom=30.0, trail_frames=60, fps=30,
-           max_seconds=None, still=None, log=print):
-    """still = list of frame numbers -> writes <out_path>_f<N>.png mockups instead of a video."""
+           max_seconds=None, still=None, log=print, export_camera=None, landmark_frames=None):
+    """still = list of frame numbers -> writes <out_path>_f<N>.png mockups instead of a video.
+    export_camera = path: write the per-frame camera JSON (camera = P1 car) for blender/landmark_render.py, no video.
+    landmark_frames = dir: composite the Blender RGBA landmark frames (e.g. the Vegas Sphere) under cars + HUD."""
     ref = traces[0]; uids = [tr['label'] for tr in traces]
     master_len = ref['dist'][-1]
     # ---- timing: the notebook's bake() mapping, unchanged ----
@@ -186,6 +188,19 @@ def render(traces, outline_path, line_paths, out_path, title1, title2, zoom=30.0
     def w2map(P):
         Q = rot(np.atleast_2d(P))
         return np.column_stack([MX + MAP / 2 + (Q[:, 0] - rc[0]) * mscale, MY + MAP / 2 - (Q[:, 1] - rc[1]) * mscale]).astype(np.int32)
+
+    if export_camera:
+        # camera = P1 car each frame, same timing/rail as the loop below; scale = w2s's scale (z=0 maps identically)
+        import landmark_camera
+        cams = [rails[ref['label']].at(float(np.interp(f / fps, tmap[ref['label']], ref['dist'])) / master_len)[:2]
+                for f in range(total_frames)]
+        landmark_camera.export_cameras(export_camera, cams, scale, WIDTH, HEIGHT, RV.CAMERA_Y_FRAC, fps, outline_path)
+        log(f"[camera] {total_frames} frames -> {export_camera} (no video written)")
+        return
+    landmarks = None
+    if landmark_frames:
+        import landmark_overlay
+        landmarks = landmark_overlay.load(landmark_frames, fps, total_frames)
 
     map_outer, map_inner = w2map(outer), w2map(inner)
     ring = {tr['label']: team_ring(tr['driver']) for tr in traces}
@@ -238,6 +253,8 @@ def render(traces, outline_path, line_paths, out_path, title1, title2, zoom=30.0
                 for k in range(len(S) - 1):
                     col = shifted_heat((0.5 * (trails[u][k][1] + trails[u][k + 1][1]) - vmin) / vspan, hue[u])
                     cv2.line(frame, tuple(map(int, S[k])), tuple(map(int, S[k + 1])), col, RV.TRAIL_THICKNESS, cv2.LINE_AA)
+        if landmarks is not None:
+            landmarks.apply(frame, f)                              # 3D landmark over road, under cars + HUD
 
         cv2.fillPoly(frame, [map_outer], RV.TRACK_FILL); cv2.fillPoly(frame, [map_inner], (0, 0, 0))
         cv2.polylines(frame, [map_outer.reshape(-1, 1, 2)], True, (120, 120, 120), 2, cv2.LINE_AA)
@@ -315,6 +332,8 @@ def main():
     ap.add_argument("--fps", type=int, default=FPS); ap.add_argument("--out", default=OUT)
     ap.add_argument("--mockup", default=None, help="frame numbers, e.g. 600,2200: PNG stills, no video")
     ap.add_argument("--max-seconds", type=float, default=None, help="preview: render only the first N seconds")
+    ap.add_argument("--export-camera", default=None, help="write per-frame camera JSON for Blender, no video")
+    ap.add_argument("--landmark-frames", default=None, help="dir of Blender RGBA landmark frames to composite")
     a = ap.parse_args()
     if len(sys.argv) == 1 and sys.stdin.isatty():      # double-click / plain run: ask, Enter keeps the default
         ask = lambda q, d: (input(f"{q} [{d}]: ").strip() or str(d))
@@ -338,8 +357,9 @@ def main():
                                       f"{traces[0]['label'].split()[0]}_vs_{traces[1]['label'].split()[0]}.mp4")
     render(traces, recipe['outline'], line_paths, out, title1, title2, zoom=a.zoom, trail_frames=a.trail_frames,
            fps=a.fps, max_seconds=a.max_seconds,
-           still=[int(x) for x in a.mockup.split(',')] if a.mockup else None)
-    if not a.max_seconds and not a.mockup:
+           still=[int(x) for x in a.mockup.split(',')] if a.mockup else None,
+           export_camera=a.export_camera, landmark_frames=a.landmark_frames)
+    if not a.max_seconds and not a.mockup and not a.export_camera:
         subprocess.run(f'explorer /select,"{out}"', shell=True)
 
 
