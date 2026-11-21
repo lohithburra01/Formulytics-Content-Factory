@@ -1,0 +1,26 @@
+{
+  "track_name": "Las Vegas Grand Prix",
+  "outline": "F1_Pipeline_Assets/tracks/las_vegas_grand_prix_outline.json",
+  "raceline": "F1_Pipeline_Assets/tracks/las_vegas_grand_prix_raceline.json",
+  "zoom": 28,
+  "note": "Vegas 2026 v2 line (2026-11-20): apex-touch optimiser on smoothed centreline base cache/vegas/cbase.json; CCW track optimised on the x-mirror. Exact command that made the shipped line (cache/vegas/opt_apex.log), incl. its env knobs.",
+  "optimiser": {
+    "script": "cache/bahrain/_opt_line_2026.py",
+    "mirror": true,
+    "env": {
+      "SUPERCLIP_MEASURED": "1",
+      "MU_LONG": "2.1",
+      "GRIP_MAP": "194:294:0.9893;452:552:1.3606;1506:1606:0.9984;2033:2133:0.9206;2137:2237:1.1644;3091:3191:0.9222;5081:5181:0.9626;5217:5317:1.1836"
+    },
+    "cda": 0.641,
+    "cl": 4.2,
+    "margin": 0.3,
+    "args": [
+      "--base", "cache/vegas/cbase.json",
+      "--outline", "F1_Pipeline_Assets/tracks/las_vegas_grand_prix_mirror_outline.json",
+      "--rho", "1.1537",
+      "--apex-w", "1.5",
+      "--init-knots", "cache/vegas/cbase_knots.npy"
+    ]
+  }
+}
