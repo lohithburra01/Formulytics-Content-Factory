@@ -1,0 +1,57 @@
+﻿[load] outer=2000 pts, inner=2000 pts
+[telemetry] 2734 samples, lap_time=91.092s, v=[86,346] km/h, soc=yes, mode=yes
+[kerbs] outer=579 corner zones, inner=576 corner zones
+[corridor.iqp] widths: right=[5.49,6.61]  left=[5.49,6.61]
+[raceline] loaded precomputed: 3060 pts, track_length=6108 m
+[align] synthetic CSV detected — alignment skipped
+[diag] raceline X[-1069,922] Y[-632,527]
+[diag] visual   X[-1078,925] Y[-635,530]
+[render] 2733 frames at 30fps (91.09s)
+[landmark] 171 frames from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\vegas\sphere_frames (hc 400.0 m)
+  frame 60/2733
+  frame 120/2733
+  frame 180/2733
+  frame 240/2733
+  frame 300/2733
+  frame 360/2733
+  frame 420/2733
+  frame 480/2733
+  frame 540/2733
+  frame 600/2733
+  frame 660/2733
+  frame 720/2733
+  frame 780/2733
+  frame 840/2733
+  frame 900/2733
+  frame 960/2733
+  frame 1020/2733
+  frame 1080/2733
+  frame 1140/2733
+  frame 1200/2733
+  frame 1260/2733
+  frame 1320/2733
+  frame 1380/2733
+  frame 1440/2733
+  frame 1500/2733
+  frame 1560/2733
+  frame 1620/2733
+  frame 1680/2733
+  frame 1740/2733
+  frame 1800/2733
+  frame 1860/2733
+  frame 1920/2733
+  frame 1980/2733
+  frame 2040/2733
+  frame 2100/2733
+  frame 2160/2733
+  frame 2220/2733
+  frame 2280/2733
+  frame 2340/2733
+  frame 2400/2733
+  frame 2460/2733
+  frame 2520/2733
+  frame 2580/2733
+  frame 2640/2733
+  frame 2700/2733
+  frame 2733/2733
+[render] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\las_vegas_grand_prix_2026_optimal_lap.mp4

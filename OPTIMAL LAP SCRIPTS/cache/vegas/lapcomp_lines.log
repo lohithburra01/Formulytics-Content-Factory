@@ -1,0 +1,18 @@
+﻿Loading 2026 Las Vegas Q ...
+Top 2: ANT, VER
+  Q1: 04:00-04:19 UTC, 22 drivers
+  Q2: 04:28-04:43 UTC, 16 drivers
+  Q3: 04:49-05:03 UTC, 10 drivers
+   ANT: 93.893s
+  Q1: 04:00-04:19 UTC, 22 drivers
+  Q2: 04:28-04:43 UTC, 16 drivers
+  Q3: 04:49-05:03 UTC, 10 drivers
+   VER: 94.151s
+[lines] VER vs ANT: top x0.9706, corner min x1.0382 -> cornering car = VER
+[lines] ANT: CdA 0.6314, CL 4.1160, margin 0.270
+[lines] ANT: optimiser run, 4 workers -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\LAP COMPARISON\lines\las_vegas_grand_prix\per_driver\ANT_670d6d6be6.log
+[lines] VER: CdA 0.6506, CL 4.2840, margin 0.330
+[lines] VER: optimiser run, 4 workers -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\LAP COMPARISON\lines\las_vegas_grand_prix\per_driver\VER_a16af2f222.log
+ANT line vs shipped: mean 0.24 m, max 2.75 m
+ANT vs VER: gap mean 0.34 m, p95 1.74 m, max 3.50 m
+mockup -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\LAP COMPARISON\mockups\per_driver_lines_ANT_vs_VER.png

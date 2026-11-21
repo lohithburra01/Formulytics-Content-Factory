@@ -1,0 +1,27 @@
+[elev] 700 pts, 600.1-616.2 m ASL (span 16.0 m) — openf1 location.z only (altitude), 2024 Q pole lap RUS; distance from car data
+[load] outer=2000 pts, inner=2000 pts
+[telemetry] 2773 samples, lap_time=92.379s, v=[85,346] km/h, soc=yes, mode=yes
+[kerbs] outer=579 corner zones, inner=576 corner zones
+[corridor.iqp] widths: right=[5.49,6.61]  left=[5.49,6.61]
+[raceline] loaded precomputed: 3063 pts, track_length=6128 m
+[align] synthetic CSV detected — alignment skipped
+[diag] raceline X[-1069,922] Y[-632,526]
+[diag] visual   X[-1078,925] Y[-635,530]
+[render] 879 frames at 30fps (92.38s)
+[landmark] 1 frames from cache/vegas/face_still (hc 400.0 m)
+  frame 60/879
+  frame 120/879
+  frame 180/879
+  frame 240/879
+  frame 300/879
+  frame 360/879
+  frame 420/879
+  frame 480/879
+  frame 540/879
+  frame 600/879
+  frame 660/879
+  frame 720/879
+  frame 780/879
+  frame 840/879
+  frame 879/879
+[render] saved -> cache/vegas/face_still/clip.mp4
