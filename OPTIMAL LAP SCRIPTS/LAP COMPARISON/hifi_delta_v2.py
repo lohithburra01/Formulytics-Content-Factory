@@ -99,7 +99,7 @@ def _f1ih_session(year, gp, session_name):
     return ses, {'meeting_name': ses['weekend_name']}
 
 def _drivers(ses):
-    if ses.get('source') != 'f1ih': return _drivers(ses)
+    if ses.get('source') != 'f1ih': return _get(OPENF1 + 'drivers', {'session_key': ses['session_key']})
     return [dict(x, driver_number=int(x['driver_number'])) for x in _get(F1IH + 'drivers', {'session_key': ses['session_key']})]
 
 def _laps(ses, driver_number=None):
@@ -143,7 +143,7 @@ def _lap_starts(ses, laps):
         ls.sort(key=lambda l: l['lap_number'])
         for i, l in enumerate(ls):
             if l.get('date_start'): out[(n, l['lap_number'])] = pd.Timestamp(l['date_start']).tz_localize(None) if pd.Timestamp(l['date_start']).tzinfo is None else pd.Timestamp(l['date_start']).tz_convert(None)
-            elif i == 0 or not ls[i - 1].get('lap_duration') or ls[i - 1]['lap_number'] != l['lap_number'] - 1: need.append((n, l['lap_number']))
+            elif ses.get('source') == 'f1ih' and (i == 0 or not ls[i - 1].get('lap_duration') or ls[i - 1]['lap_number'] != l['lap_number'] - 1): need.append((n, l['lap_number']))   # F1IH car_data needs an F1IH session key
     def first(k):
         c = _get(F1IH_CAR, {'driver_number': str(k[0]), 'lap_number': k[1], 'session_key': ses['session_key']})
         return k, (pd.Timestamp(c[0]['date']) if isinstance(c, list) and c else None)
