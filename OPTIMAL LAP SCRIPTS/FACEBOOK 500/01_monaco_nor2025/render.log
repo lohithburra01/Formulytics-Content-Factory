@@ -1,0 +1,10 @@
+[telemetry] 259 samples, lap_time=69.954s, v=[46,289] km/h, soc=no, mode=yes
+[telemetry] 270 samples, lap_time=72.051s, v=[44,289] km/h, soc=no, mode=yes
+  frame 300/2222
+  frame 600/2222
+  frame 900/2222
+  frame 1200/2222
+  frame 1500/2222
+  frame 1800/2222
+  frame 2100/2222
+[dual-v3] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\FACEBOOK 500\01_monaco_nor2025\monaco_2025_vs_2026.mp4  (2222 frames)
