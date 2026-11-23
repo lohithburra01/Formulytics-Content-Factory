@@ -1,0 +1,10 @@
+[telemetry] 312 samples, lap_time=73.447s, v=[101,318] km/h, soc=no, mode=yes
+[telemetry] 299 samples, lap_time=77.207s, v=[92,331] km/h, soc=no, mode=yes
+  frame 300/2377
+  frame 600/2377
+  frame 900/2377
+  frame 1200/2377
+  frame 1500/2377
+  frame 1800/2377
+  frame 2100/2377
+[dual-v3] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\FACEBOOK 500\04_hungary\hungary_2020_vs_2026.mp4  (2377 frames)
