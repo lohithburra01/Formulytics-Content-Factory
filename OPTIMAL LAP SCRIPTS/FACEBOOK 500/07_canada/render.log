@@ -1,0 +1,10 @@
+[telemetry] 292 samples, lap_time=70.240s, v=[59,334] km/h, soc=no, mode=yes
+[telemetry] 275 samples, lap_time=72.578s, v=[60,332] km/h, soc=no, mode=yes
+  frame 300/2238
+  frame 600/2238
+  frame 900/2238
+  frame 1200/2238
+  frame 1500/2238
+  frame 1800/2238
+  frame 2100/2238
+[dual-v3] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\FACEBOOK 500\07_canada\canada_2019_vs_2026.mp4  (2238 frames)
