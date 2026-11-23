@@ -1,0 +1,12 @@
+[telemetry] 350 samples, lap_time=84.303s, v=[93,319] km/h, soc=no, mode=yes
+[telemetry] 335 samples, lap_time=88.111s, v=[87,317] km/h, soc=no, mode=yes
+  frame 300/2704
+  frame 600/2704
+  frame 900/2704
+  frame 1200/2704
+  frame 1500/2704
+  frame 1800/2704
+  frame 2100/2704
+  frame 2400/2704
+  frame 2700/2704
+[dual-v3] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\FACEBOOK 500\02_silverstone\silverstone_2020_vs_2026.mp4  (2704 frames)
