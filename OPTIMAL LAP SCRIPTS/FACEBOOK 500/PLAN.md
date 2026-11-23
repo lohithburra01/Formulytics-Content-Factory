@@ -38,3 +38,19 @@ Abu Dhabi 2021 VER vs HAM (needs a new track bring-up; stretch only if time is l
 ### 01 Monaco DONE: 01_monaco/monaco_2019_vs_2026.mp4 (74.1 s, 2222 fr, zoom 28). HAM 2019 lap 27 1:10.166 vs ANT 2026 lap 27 1:12.051, gap 1.89 s.
 Cars: HAM cda 1.730 cl 5.591 m743, ANT cda 1.745 cl 4.977 m768, rho 1.18 (trace corr 0.90/0.91). Lines Rmin 10 m, 0 off-track, apex gaps <=0.37 m, gap mean 0.20/max 1.20 m.
 Next: 02 Silverstone HAM 2020 vs 2026 pole.
+
+## 2026-11-23 SERIES BUILT (tools/build_dual.py; runners tools/run_series.sh + run_fix.sh). All lines 0 off-track. Videos are gitignored (on disk only).
+| # | Folder / video | Old lap | 2026 pole | Gap | Length |
+|---|---|---|---|---|---|
+| 01 | 01_monaco_nor2025/monaco_2025_vs_2026.mp4 | NOR 2025 1:09.954 (record) | ANT 1:12.051 | +2.10 | 74 s |
+| 02 | 02_silverstone/silverstone_2020_vs_2026.mp4 | HAM 2020 1:24.303 (record) | ANT 1:28.111 | +3.81 | 90 s |
+| 03 | 03_spa/spa_2025_vs_2026.mp4 | NOR 2025 1:40.562 (record) | ANT 1:44.361 | +3.80 | 106 s |
+| 04 | 04_hungary/hungary_2020_vs_2026.mp4 | HAM 2020 1:13.447 (record) | NOR 1:17.207 | +3.76 | 79 s |
+| 05 | 05_austria/austria_2019_vs_2026.mp4 | LEC 2019 1:03.003 (pole) | RUS 1:06.113 | +3.11 | 68 s |
+| 06 | 06_monza/monza_2018_vs_2026.mp4 | RAI 2018 1:19.119 (pole) | GAS 1:21.786 | +2.67 | 84 s |
+| 07 | 07_canada/canada_2019_vs_2026.mp4 | VET 2019 1:10.240 (record) | RUS 1:12.578 | +2.34 | 75 s |
+| 08 | 08_zandvoort/zandvoort_2021_vs_2026.mp4 | VER 2021 1:08.885 (pole) | NOR 1:11.163 | +2.28 | 73 s |
+| 09 | 09_catalunya/catalunya_2024_vs_2026.mp4 | NOR 2024 1:11.383 (record) | RUS 1:14.679 | +3.30 | 77 s |
+(01_monaco = older HAM 2019 version, kept, not for posting: label said RECORD wrongly.)
+GOTCHA: 2026 NORRIS = car #1 (not 4). F1IH 2026 Catalunya = "Barcelona Grand Prix". Austria outline copied austrian_grand_prix.json -> _outline.json.
+Next options: Suzuka VET 2019 / Albert Park (need track bring-up), Baku LEC 2023, Singapore RUS 2025, Austin BOT 2019.
