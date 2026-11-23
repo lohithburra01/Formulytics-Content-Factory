@@ -1,0 +1,13 @@
+[telemetry] 376 samples, lap_time=100.562s, v=[75,339] km/h, soc=no, mode=yes
+[telemetry] 380 samples, lap_time=104.361s, v=[75,336] km/h, soc=no, mode=yes
+  frame 300/3191
+  frame 600/3191
+  frame 900/3191
+  frame 1200/3191
+  frame 1500/3191
+  frame 1800/3191
+  frame 2100/3191
+  frame 2400/3191
+  frame 2700/3191
+  frame 3000/3191
+[dual-v3] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\FACEBOOK 500\03_spa\spa_2025_vs_2026.mp4  (3191 frames)
