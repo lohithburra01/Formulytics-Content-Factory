@@ -1,0 +1,5 @@
+D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\FACEBOOK 500\tools\check_lines.py:12: DeprecationWarning: Arrays of 2-dimensional vectors are deprecated. Use arrays of 3-dimensional vectors instead. (deprecated in NumPy 2.0)
+  po, pi = Path(out), Path(inn); big, small = (po, pi) if abs(np.cross(out[:-1], out[1:]).sum()) > abs(np.cross(inn[:-1], inn[1:]).sum()) else (pi, po)
+NORRIS 2024 · RECORD: len 4577 m, Rmin 36.2 m, off-track 0
+RUSSELL 2026 · POLE: len 4577 m, Rmin 33.7 m, off-track 0
+gap between lines: mean 0.21 m, max 2.56 m

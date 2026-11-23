@@ -1,0 +1,45 @@
+[opt26] apex penalty on 16 corners at [823, 964, 1110, 1231, 1684, 1805, 2111, 2513, 2654, 2860, 3464, 3584, 3714, 3835, 4019, 4297]
+[opt26] 3054 stations, 255 knots, corridor median 12.4 m
+[opt26] base 113.688s
+[opt26] step 1.0 sweep 0: 95.877s (-17.811) acc 13 t 29s
+[opt26] step 1.0 sweep 1: 87.265s (-26.423) acc 11 t 49s
+[opt26] step 1.0 sweep 2: 81.993s (-31.695) acc 7 t 68s
+[opt26] step 1.0 sweep 3: 79.751s (-33.937) acc 5 t 88s
+[opt26] step 1.0 sweep 4: 78.419s (-35.269) acc 7 t 108s
+[opt26] step 1.0 sweep 5: 77.008s (-36.680) acc 6 t 128s
+[opt26] step 1.0 sweep 6: 76.630s (-37.058) acc 5 t 148s
+[opt26] step 1.0 sweep 7: 76.074s (-37.614) acc 1 t 167s
+[opt26] step 1.0 sweep 8: 75.793s (-37.895) acc 1 t 187s
+[opt26] step 1.0 sweep 9: 75.552s (-38.136) acc 1 t 207s
+[opt26] step 1.0 sweep 10: 75.392s (-38.296) acc 1 t 226s
+[opt26] step 1.0 sweep 11: 75.377s (-38.310) acc 1 t 246s
+[opt26] step 0.5 sweep 0: 73.365s (-40.323) acc 27 t 265s
+[opt26] step 0.5 sweep 1: 72.452s (-41.236) acc 20 t 284s
+[opt26] step 0.5 sweep 2: 72.411s (-41.277) acc 1 t 304s
+[opt26] step 0.5 sweep 3: 72.256s (-41.432) acc 14 t 323s
+[opt26] step 0.5 sweep 4: 72.138s (-41.550) acc 7 t 343s
+[opt26] step 0.5 sweep 5: 72.113s (-41.575) acc 4 t 362s
+[opt26] step 0.5 sweep 6: 72.096s (-41.592) acc 3 t 382s
+[opt26] step 0.5 sweep 7: 72.085s (-41.603) acc 2 t 403s
+[opt26] step 0.5 sweep 8: 72.069s (-41.619) acc 1 t 423s
+[opt26] step 0.25 sweep 0: 71.532s (-42.156) acc 33 t 463s
+[opt26] step 0.25 sweep 1: 71.009s (-42.679) acc 30 t 482s
+[opt26] step 0.25 sweep 2: 70.855s (-42.833) acc 20 t 502s
+[opt26] step 0.25 sweep 3: 70.796s (-42.892) acc 12 t 523s
+[opt26] step 0.25 sweep 4: 70.767s (-42.921) acc 7 t 542s
+[opt26] step 0.25 sweep 5: 70.760s (-42.928) acc 3 t 562s
+[opt26] step 0.25 sweep 6: 70.757s (-42.931) acc 3 t 582s
+[opt26] step 0.25 sweep 7: 70.752s (-42.936) acc 3 t 603s
+[opt26] step 0.25 sweep 8: 70.749s (-42.939) acc 1 t 617s
+[opt26] step 0.25 sweep 9: 70.748s (-42.940) acc 1 t 630s
+[opt26] step 0.25 sweep 10: 70.747s (-42.941) acc 2 t 644s
+[opt26] step 0.25 sweep 11: 70.743s (-42.945) acc 2 t 657s
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[opt26] apex gaps 824:0.12 965:0.23 1110:0.04 1232:0.55 1685:0.20 1805:0.11 2111:0.11 2514:0.16 2654:0.21 2861:0.71 3465:0.14 3585:0.16 3714:0.15 3835:0.28 4019:0.14 4297:0.58 pure lap 68.356s
+[opt26] done: 70.743s (base 113.688), viol 0.000 m

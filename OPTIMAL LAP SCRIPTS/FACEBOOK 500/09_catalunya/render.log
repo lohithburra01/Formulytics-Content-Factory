@@ -1,0 +1,10 @@
+[telemetry] 272 samples, lap_time=71.383s, v=[113,325] km/h, soc=no, mode=yes
+[telemetry] 282 samples, lap_time=74.679s, v=[103,341] km/h, soc=no, mode=yes
+  frame 300/2301
+  frame 600/2301
+  frame 900/2301
+  frame 1200/2301
+  frame 1500/2301
+  frame 1800/2301
+  frame 2100/2301
+[dual-v3] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\FACEBOOK 500\09_catalunya\catalunya_2024_vs_2026.mp4  (2301 frames)
