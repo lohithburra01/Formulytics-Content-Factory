@@ -1,0 +1,7 @@
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+DRS zones: [] top 329.0
+it0: cda 1.2804 cl 2.9420 -> lap 66.113 top 327.8 min 84.6
+it1: cda 1.2591 cl 2.9125 -> lap 66.113 top 329.0 min 84.6
+it2: cda 1.2585 cl 2.9117 -> lap 66.113 top 329.0 min 84.6
+it3: cda 1.2585 cl 2.9117 -> lap 66.113 top 329.0 min 84.6
+speed corr vs real 0.983, RMSE 12.3 km/h

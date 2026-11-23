@@ -1,0 +1,9 @@
+[telemetry] 265 samples, lap_time=63.003s, v=[72,330] km/h, soc=no, mode=yes
+[telemetry] 254 samples, lap_time=66.113s, v=[71,329] km/h, soc=no, mode=yes
+  frame 300/2044
+  frame 600/2044
+  frame 900/2044
+  frame 1200/2044
+  frame 1500/2044
+  frame 1800/2044
+[dual-v3] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\FACEBOOK 500\05_austria\austria_2019_vs_2026.mp4  (2044 frames)

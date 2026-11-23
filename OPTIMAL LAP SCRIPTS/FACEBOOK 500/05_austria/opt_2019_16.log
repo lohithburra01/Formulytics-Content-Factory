@@ -1,0 +1,41 @@
+[opt26] apex penalty on 11 corners at [441, 1366, 2174, 2295, 2620, 2741, 2912, 3032, 3192, 3788, 3959]
+[opt26] 2860 stations, 239 knots, corridor median 12.4 m
+[opt26] base 207.049s
+[opt26] step 1.0 sweep 0: 165.868s (-41.181) acc 5 t 23s
+[opt26] step 1.0 sweep 1: 136.313s (-70.736) acc 4 t 40s
+[opt26] step 1.0 sweep 2: 113.024s (-94.025) acc 4 t 57s
+[opt26] step 1.0 sweep 3: 95.454s (-111.595) acc 3 t 73s
+[opt26] step 1.0 sweep 4: 83.870s (-123.179) acc 2 t 90s
+[opt26] step 1.0 sweep 5: 78.196s (-128.853) acc 3 t 107s
+[opt26] step 1.0 sweep 6: 75.918s (-131.131) acc 4 t 125s
+[opt26] step 1.0 sweep 7: 74.842s (-132.207) acc 3 t 142s
+[opt26] step 1.0 sweep 8: 73.702s (-133.347) acc 3 t 159s
+[opt26] step 1.0 sweep 9: 72.663s (-134.386) acc 4 t 176s
+[opt26] step 1.0 sweep 10: 71.723s (-135.326) acc 3 t 193s
+[opt26] step 1.0 sweep 11: 71.037s (-136.012) acc 2 t 210s
+[opt26] step 0.5 sweep 0: 69.809s (-137.240) acc 17 t 227s
+[opt26] step 0.5 sweep 1: 69.171s (-137.878) acc 14 t 244s
+[opt26] step 0.5 sweep 2: 68.577s (-138.472) acc 10 t 261s
+[opt26] step 0.5 sweep 3: 67.897s (-139.152) acc 12 t 278s
+[opt26] step 0.5 sweep 4: 67.781s (-139.268) acc 9 t 296s
+[opt26] step 0.5 sweep 5: 67.175s (-139.874) acc 9 t 314s
+[opt26] step 0.5 sweep 6: 66.714s (-140.335) acc 6 t 331s
+[opt26] step 0.5 sweep 7: 66.649s (-140.400) acc 3 t 348s
+[opt26] step 0.5 sweep 8: 66.649s (-140.400) acc 1 t 365s
+[opt26] step 0.25 sweep 0: 66.452s (-140.597) acc 20 t 400s
+[opt26] step 0.25 sweep 1: 66.186s (-140.863) acc 17 t 417s
+[opt26] step 0.25 sweep 2: 66.160s (-140.890) acc 6 t 434s
+[opt26] step 0.25 sweep 3: 66.149s (-140.900) acc 4 t 452s
+[opt26] step 0.25 sweep 4: 66.128s (-140.921) acc 2 t 469s
+[opt26] step 0.25 sweep 5: 66.125s (-140.924) acc 2 t 486s
+[opt26] step 0.25 sweep 6: 66.124s (-140.925) acc 1 t 504s
+[opt26] step 0.25 sweep 7: 66.123s (-140.926) acc 1 t 521s
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[opt26] apex gaps 441:-0.00 1366:0.07 2174:0.30 2296:0.15 2621:0.19 2742:0.38 2912:0.42 3033:0.24 3192:0.12 3789:0.53 3959:0.29 pure lap 64.143s
+[opt26] done: 66.123s (base 207.049), viol 0.003 m
