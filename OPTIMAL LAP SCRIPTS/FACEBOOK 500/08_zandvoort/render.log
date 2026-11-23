@@ -1,0 +1,10 @@
+[telemetry] 288 samples, lap_time=68.885s, v=[107,309] km/h, soc=no, mode=yes
+[telemetry] 270 samples, lap_time=71.163s, v=[93,316] km/h, soc=no, mode=yes
+  frame 300/2195
+  frame 600/2195
+  frame 900/2195
+  frame 1200/2195
+  frame 1500/2195
+  frame 1800/2195
+  frame 2100/2195
+[dual-v3] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\FACEBOOK 500\08_zandvoort\zandvoort_2021_vs_2026.mp4  (2195 frames)
