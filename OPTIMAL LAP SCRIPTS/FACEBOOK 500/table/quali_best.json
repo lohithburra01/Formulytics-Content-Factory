@@ -1,0 +1,965 @@
+{
+"2018": {
+"albert_park": [
+81.164,
+"HAM",
+"Australian Grand Prix"
+],
+"bahrain": [
+87.958,
+"VET",
+"Bahrain Grand Prix"
+],
+"shanghai": [
+91.095,
+"VET",
+"Chinese Grand Prix"
+],
+"baku": [
+101.49799999999999,
+"VET",
+"Azerbaijan Grand Prix"
+],
+"catalunya": [
+76.173,
+"HAM",
+"Spanish Grand Prix"
+],
+"monaco": [
+70.81,
+"RIC",
+"Monaco Grand Prix"
+],
+"villeneuve": [
+70.764,
+"VET",
+"Canadian Grand Prix"
+],
+"ricard": [
+90.029,
+"HAM",
+"French Grand Prix"
+],
+"red_bull_ring": [
+63.13,
+"BOT",
+"Austrian Grand Prix"
+],
+"silverstone": [
+85.892,
+"HAM",
+"British Grand Prix"
+],
+"hockenheimring": [
+71.212,
+"VET",
+"German Grand Prix"
+],
+"hungaroring": [
+76.666,
+"VET",
+"Hungarian Grand Prix"
+],
+"spa": [
+101.501,
+"VET",
+"Belgian Grand Prix"
+],
+"monza": [
+79.119,
+"RAI",
+"Italian Grand Prix"
+],
+"marina_bay": [
+96.015,
+"HAM",
+"Singapore Grand Prix"
+],
+"sochi": [
+91.387,
+"BOT",
+"Russian Grand Prix"
+],
+"suzuka": [
+87.76,
+"HAM",
+"Japanese Grand Prix"
+],
+"americas": [
+92.237,
+"HAM",
+"United States Grand Prix"
+],
+"rodriguez": [
+74.759,
+"RIC",
+"Mexican Grand Prix"
+],
+"interlagos": [
+67.281,
+"HAM",
+"Brazilian Grand Prix"
+],
+"yas_marina": [
+94.794,
+"HAM",
+"Abu Dhabi Grand Prix"
+]
+},
+"2019": {
+"albert_park": [
+80.486,
+"HAM",
+"Australian Grand Prix"
+],
+"bahrain": [
+87.866,
+"LEC",
+"Bahrain Grand Prix"
+],
+"shanghai": [
+91.547,
+"BOT",
+"Chinese Grand Prix"
+],
+"baku": [
+100.495,
+"BOT",
+"Azerbaijan Grand Prix"
+],
+"catalunya": [
+75.406,
+"BOT",
+"Spanish Grand Prix"
+],
+"monaco": [
+70.166,
+"HAM",
+"Monaco Grand Prix"
+],
+"villeneuve": [
+70.24,
+"VET",
+"Canadian Grand Prix"
+],
+"ricard": [
+88.319,
+"HAM",
+"French Grand Prix"
+],
+"red_bull_ring": [
+63.003,
+"LEC",
+"Austrian Grand Prix"
+],
+"silverstone": [
+85.093,
+"BOT",
+"British Grand Prix"
+],
+"hockenheimring": [
+71.767,
+"HAM",
+"German Grand Prix"
+],
+"hungaroring": [
+74.572,
+"VER",
+"Hungarian Grand Prix"
+],
+"spa": [
+102.519,
+"LEC",
+"Belgian Grand Prix"
+],
+"monza": [
+79.307,
+"LEC",
+"Italian Grand Prix"
+],
+"marina_bay": [
+96.217,
+"LEC",
+"Singapore Grand Prix"
+],
+"sochi": [
+91.628,
+"LEC",
+"Russian Grand Prix"
+],
+"suzuka": [
+87.064,
+"VET",
+"Japanese Grand Prix"
+],
+"rodriguez": [
+74.758,
+"VER",
+"Mexican Grand Prix"
+],
+"americas": [
+92.029,
+"BOT",
+"United States Grand Prix"
+],
+"interlagos": [
+67.503,
+"VER",
+"Brazilian Grand Prix"
+],
+"yas_marina": [
+94.779,
+"HAM",
+"Abu Dhabi Grand Prix"
+]
+},
+"2020": {
+"red_bull_ring": [
+62.939,
+"BOT",
+"Austrian Grand Prix"
+],
+"hungaroring": [
+73.447,
+"HAM",
+"Hungarian Grand Prix"
+],
+"silverstone": [
+84.303,
+"HAM",
+"British Grand Prix"
+],
+"catalunya": [
+75.584,
+"HAM",
+"Spanish Grand Prix"
+],
+"spa": [
+101.25200000000001,
+"HAM",
+"Belgian Grand Prix"
+],
+"monza": [
+78.887,
+"HAM",
+"Italian Grand Prix"
+],
+"mugello": [
+75.144,
+"HAM",
+"Tuscan Grand Prix"
+],
+"sochi": [
+91.304,
+"HAM",
+"Russian Grand Prix"
+],
+"nurburgring": [
+85.269,
+"BOT",
+"Eifel Grand Prix"
+],
+"portimao": [
+76.46600000000001,
+"BOT",
+"Portuguese Grand Prix"
+],
+"imola": [
+73.609,
+"BOT",
+"Emilia Romagna Grand Prix"
+],
+"istanbul": [
+107.765,
+"STR",
+"Turkish Grand Prix"
+],
+"bahrain": [
+53.377,
+"BOT",
+"Sakhir Grand Prix"
+],
+"yas_marina": [
+95.24600000000001,
+"VER",
+"Abu Dhabi Grand Prix"
+]
+},
+"2021": {
+"bahrain": [
+88.997,
+"VER",
+"Bahrain Grand Prix"
+],
+"imola": [
+74.411,
+"HAM",
+"Emilia Romagna Grand Prix"
+],
+"portimao": [
+77.968,
+"HAM",
+"Portuguese Grand Prix"
+],
+"catalunya": [
+76.741,
+"HAM",
+"Spanish Grand Prix"
+],
+"monaco": [
+70.346,
+"LEC",
+"Monaco Grand Prix"
+],
+"baku": [
+101.218,
+"LEC",
+"Azerbaijan Grand Prix"
+],
+"ricard": [
+89.99,
+"VER",
+"French Grand Prix"
+],
+"red_bull_ring": [
+63.72,
+"VER",
+"Austrian Grand Prix"
+],
+"silverstone": [
+86.023,
+"HAM",
+"British Grand Prix"
+],
+"hungaroring": [
+75.419,
+"HAM",
+"Hungarian Grand Prix"
+],
+"spa": [
+116.025,
+"NOR",
+"Belgian Grand Prix"
+],
+"zandvoort": [
+68.885,
+"VER",
+"Dutch Grand Prix"
+],
+"monza": [
+79.555,
+"BOT",
+"Italian Grand Prix"
+],
+"sochi": [
+101.993,
+"NOR",
+"Russian Grand Prix"
+],
+"istanbul": [
+82.868,
+"HAM",
+"Turkish Grand Prix"
+],
+"americas": [
+92.91,
+"VER",
+"United States Grand Prix"
+],
+"rodriguez": [
+75.875,
+"BOT",
+"Mexico City Grand Prix"
+],
+"interlagos": [
+67.934,
+"HAM",
+"S\u00e3o Paulo Grand Prix"
+],
+"losail": [
+80.827,
+"HAM",
+"Qatar Grand Prix"
+],
+"jeddah": [
+87.511,
+"HAM",
+"Saudi Arabian Grand Prix"
+],
+"yas_marina": [
+82.10900000000001,
+"VER",
+"Abu Dhabi Grand Prix"
+]
+},
+"2022": {
+"bahrain": [
+90.55799999999999,
+"LEC",
+"Bahrain Grand Prix"
+],
+"jeddah": [
+88.2,
+"PER",
+"Saudi Arabian Grand Prix"
+],
+"albert_park": [
+77.868,
+"LEC",
+"Australian Grand Prix"
+],
+"imola": [
+78.793,
+"VER",
+"Emilia Romagna Grand Prix"
+],
+"miami": [
+88.79599999999999,
+"LEC",
+"Miami Grand Prix"
+],
+"catalunya": [
+78.75,
+"LEC",
+"Spanish Grand Prix"
+],
+"monaco": [
+71.376,
+"LEC",
+"Monaco Grand Prix"
+],
+"baku": [
+101.35900000000001,
+"LEC",
+"Azerbaijan Grand Prix"
+],
+"villeneuve": [
+81.299,
+"VER",
+"Canadian Grand Prix"
+],
+"silverstone": [
+99.12899999999999,
+"VER",
+"British Grand Prix"
+],
+"red_bull_ring": [
+64.984,
+"VER",
+"Austrian Grand Prix"
+],
+"ricard": [
+90.872,
+"LEC",
+"French Grand Prix"
+],
+"hungaroring": [
+77.377,
+"RUS",
+"Hungarian Grand Prix"
+],
+"spa": [
+103.66499999999999,
+"VER",
+"Belgian Grand Prix"
+],
+"zandvoort": [
+70.342,
+"VER",
+"Dutch Grand Prix"
+],
+"monza": [
+80.161,
+"LEC",
+"Italian Grand Prix"
+],
+"marina_bay": [
+109.412,
+"LEC",
+"Singapore Grand Prix"
+],
+"suzuka": [
+89.304,
+"VER",
+"Japanese Grand Prix"
+],
+"americas": [
+94.356,
+"SAI",
+"United States Grand Prix"
+],
+"rodriguez": [
+77.775,
+"VER",
+"Mexico City Grand Prix"
+],
+"interlagos": [
+70.881,
+"VER",
+"S\u00e3o Paulo Grand Prix"
+],
+"yas_marina": [
+83.824,
+"VER",
+"Abu Dhabi Grand Prix"
+]
+},
+"2023": {
+"bahrain": [
+89.708,
+"VER",
+"Bahrain Grand Prix"
+],
+"jeddah": [
+88.265,
+"PER",
+"Saudi Arabian Grand Prix"
+],
+"albert_park": [
+76.732,
+"VER",
+"Australian Grand Prix"
+],
+"baku": [
+100.203,
+"LEC",
+"Azerbaijan Grand Prix"
+],
+"miami": [
+86.814,
+"VER",
+"Miami Grand Prix"
+],
+"monaco": [
+71.365,
+"VER",
+"Monaco Grand Prix"
+],
+"catalunya": [
+72.272,
+"VER",
+"Spanish Grand Prix"
+],
+"villeneuve": [
+78.725,
+"ALB",
+"Canadian Grand Prix"
+],
+"red_bull_ring": [
+64.391,
+"VER",
+"Austrian Grand Prix"
+],
+"silverstone": [
+86.72,
+"VER",
+"British Grand Prix"
+],
+"hungaroring": [
+76.60900000000001,
+"HAM",
+"Hungarian Grand Prix"
+],
+"spa": [
+106.168,
+"VER",
+"Belgian Grand Prix"
+],
+"zandvoort": [
+70.56700000000001,
+"VER",
+"Dutch Grand Prix"
+],
+"monza": [
+80.294,
+"SAI",
+"Italian Grand Prix"
+],
+"marina_bay": [
+90.98400000000001,
+"SAI",
+"Singapore Grand Prix"
+],
+"suzuka": [
+88.877,
+"VER",
+"Japanese Grand Prix"
+],
+"losail": [
+83.77799999999999,
+"VER",
+"Qatar Grand Prix"
+],
+"americas": [
+94.723,
+"LEC",
+"United States Grand Prix"
+],
+"rodriguez": [
+77.166,
+"LEC",
+"Mexico City Grand Prix"
+],
+"interlagos": [
+70.021,
+"NOR",
+"S\u00e3o Paulo Grand Prix"
+],
+"vegas": [
+92.726,
+"LEC",
+"Las Vegas Grand Prix"
+],
+"yas_marina": [
+83.445,
+"VER",
+"Abu Dhabi Grand Prix"
+]
+},
+"2024": {
+"bahrain": [
+89.16499999999999,
+"LEC",
+"Bahrain Grand Prix"
+],
+"jeddah": [
+87.47200000000001,
+"VER",
+"Saudi Arabian Grand Prix"
+],
+"albert_park": [
+75.91499999999999,
+"VER",
+"Australian Grand Prix"
+],
+"suzuka": [
+88.197,
+"VER",
+"Japanese Grand Prix"
+],
+"shanghai": [
+93.66,
+"VER",
+"Chinese Grand Prix"
+],
+"miami": [
+87.241,
+"VER",
+"Miami Grand Prix"
+],
+"imola": [
+74.746,
+"VER",
+"Emilia Romagna Grand Prix"
+],
+"monaco": [
+70.27,
+"LEC",
+"Monaco Grand Prix"
+],
+"villeneuve": [
+71.742,
+"RUS",
+"Canadian Grand Prix"
+],
+"catalunya": [
+71.383,
+"NOR",
+"Spanish Grand Prix"
+],
+"red_bull_ring": [
+64.314,
+"VER",
+"Austrian Grand Prix"
+],
+"silverstone": [
+85.819,
+"RUS",
+"British Grand Prix"
+],
+"hungaroring": [
+75.227,
+"NOR",
+"Hungarian Grand Prix"
+],
+"spa": [
+113.15899999999999,
+"VER",
+"Belgian Grand Prix"
+],
+"zandvoort": [
+69.673,
+"NOR",
+"Dutch Grand Prix"
+],
+"monza": [
+79.327,
+"NOR",
+"Italian Grand Prix"
+],
+"baku": [
+101.36500000000001,
+"LEC",
+"Azerbaijan Grand Prix"
+],
+"marina_bay": [
+89.525,
+"NOR",
+"Singapore Grand Prix"
+],
+"americas": [
+92.33,
+"NOR",
+"United States Grand Prix"
+],
+"rodriguez": [
+75.946,
+"SAI",
+"Mexico City Grand Prix"
+],
+"interlagos": [
+83.405,
+"NOR",
+"S\u00e3o Paulo Grand Prix"
+],
+"vegas": [
+92.312,
+"RUS",
+"Las Vegas Grand Prix"
+],
+"losail": [
+80.52,
+"VER",
+"Qatar Grand Prix"
+],
+"yas_marina": [
+82.595,
+"NOR",
+"Abu Dhabi Grand Prix"
+]
+},
+"2025": {
+"albert_park": [
+75.096,
+"NOR",
+"Australian Grand Prix"
+],
+"shanghai": [
+90.64099999999999,
+"PIA",
+"Chinese Grand Prix"
+],
+"suzuka": [
+86.983,
+"VER",
+"Japanese Grand Prix"
+],
+"bahrain": [
+89.84100000000001,
+"PIA",
+"Bahrain Grand Prix"
+],
+"jeddah": [
+87.294,
+"VER",
+"Saudi Arabian Grand Prix"
+],
+"imola": [
+74.67,
+"PIA",
+"Emilia Romagna Grand Prix"
+],
+"monaco": [
+69.95400000000001,
+"NOR",
+"Monaco Grand Prix"
+],
+"catalunya": [
+71.54599999999999,
+"PIA",
+"Spanish Grand Prix"
+],
+"villeneuve": [
+70.899,
+"RUS",
+"Canadian Grand Prix"
+],
+"red_bull_ring": [
+63.971000000000004,
+"NOR",
+"Austrian Grand Prix"
+],
+"silverstone": [
+84.892,
+"VER",
+"British Grand Prix"
+],
+"spa": [
+100.562,
+"NOR",
+"Belgian Grand Prix"
+],
+"hungaroring": [
+74.89,
+"NOR",
+"Hungarian Grand Prix"
+],
+"zandvoort": [
+68.662,
+"PIA",
+"Dutch Grand Prix"
+],
+"monza": [
+78.792,
+"VER",
+"Italian Grand Prix"
+],
+"baku": [
+101.11699999999999,
+"VER",
+"Azerbaijan Grand Prix"
+],
+"marina_bay": [
+89.158,
+"RUS",
+"Singapore Grand Prix"
+],
+"americas": [
+92.50999999999999,
+"VER",
+"United States Grand Prix"
+],
+"rodriguez": [
+75.586,
+"NOR",
+"Mexico City Grand Prix"
+],
+"interlagos": [
+69.511,
+"NOR",
+"S\u00e3o Paulo Grand Prix"
+],
+"vegas": [
+107.934,
+"NOR",
+"Las Vegas Grand Prix"
+],
+"losail": [
+79.387,
+"PIA",
+"Qatar Grand Prix"
+],
+"yas_marina": [
+82.207,
+"VER",
+"Abu Dhabi Grand Prix"
+]
+},
+"2026": {
+"albert_park": [
+78.518,
+"RUS",
+"Australian Grand Prix"
+],
+"shanghai": [
+92.064,
+"ANT",
+"Chinese Grand Prix"
+],
+"suzuka": [
+88.77799999999999,
+"ANT",
+"Japanese Grand Prix"
+],
+"miami": [
+87.798,
+"ANT",
+"Miami Grand Prix"
+],
+"villeneuve": [
+72.578,
+"RUS",
+"Canadian Grand Prix"
+],
+"monaco": [
+72.051,
+"ANT",
+"Monaco Grand Prix"
+],
+"catalunya": [
+74.679,
+"RUS",
+"Barcelona Grand Prix"
+],
+"red_bull_ring": [
+66.113,
+"RUS",
+"Austrian Grand Prix"
+],
+"silverstone": [
+88.111,
+"ANT",
+"British Grand Prix"
+],
+"spa": [
+104.36099999999999,
+"ANT",
+"Belgian Grand Prix"
+],
+"hungaroring": [
+77.207,
+"NOR",
+"Hungarian Grand Prix"
+],
+"zandvoort": [
+71.163,
+"NOR",
+"Dutch Grand Prix"
+],
+"monza": [
+81.786,
+"GAS",
+"Italian Grand Prix"
+],
+"madring": [
+91.824,
+"NOR",
+"Spanish Grand Prix"
+],
+"baku": [
+102.52600000000001,
+"RUS",
+"Azerbaijan Grand Prix"
+],
+"sepang": [
+95.13,
+"VER",
+"Bahrain Grand Prix in Malaysia"
+],
+"marina_bay": [
+91.373,
+"VER",
+"Singapore Grand Prix"
+],
+"americas": [
+94.035,
+"ANT",
+"United States Grand Prix"
+],
+"rodriguez": [
+76.514,
+"HAM",
+"Mexico City Grand Prix"
+],
+"interlagos": [
+86.745,
+"RUS",
+"Brazilian Grand Prix"
+],
+"vegas": [
+93.893,
+"ANT",
+"Las Vegas Grand Prix"
+]
+}
+}
