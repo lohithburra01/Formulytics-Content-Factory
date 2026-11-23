@@ -1,0 +1,11 @@
+[telemetry] 329 samples, lap_time=79.119s, v=[68,347] km/h, soc=no, mode=yes
+[telemetry] 308 samples, lap_time=81.786s, v=[71,342] km/h, soc=no, mode=yes
+  frame 300/2514
+  frame 600/2514
+  frame 900/2514
+  frame 1200/2514
+  frame 1500/2514
+  frame 1800/2514
+  frame 2100/2514
+  frame 2400/2514
+[dual-v3] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\FACEBOOK 500\06_monza\monza_2018_vs_2026.mp4  (2514 frames)
