@@ -1,3 +1,7 @@
+# >>> FACEBOOK 500 SERIES (2026-11-23) <<<
+- Plan + per-video log: FACEBOOK 500/PLAN.md. $500 payout: >=6 videos >=1 min w/ 50k views by ~11-30. Legend Q lap vs REAL 2026 Q pole, own lines.
+- 01 Monaco HAM 2019 vs ANT 2026 rendered + committed. Next: Silverstone, Monza, Canada, Austria, Spa, Zandvoort, Hungary, Bahrain, Catalunya.
+
 # >>> LAS VEGAS 2026 + 3D SPHERE (2026-11-19/20) <<<
 - 2026-11-21: optimal-lap label changed to 1:32.684 (label only; backup cache/vegas/optimal_lap_label91125_backup.mp4). Real Q: ANT 1:33.893, VER 1:34.151.
 - 2026-11-21 LAP COMPARISON ANT vs VER Q rendered WITH Sphere + per-driver lines: LAP COMPARISON/las_vegas_grand_prix_2026_q_ANT_vs_VER.mp4 (2824 fr, zoom 40; old = _v1.mp4).
