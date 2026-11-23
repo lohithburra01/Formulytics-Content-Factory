@@ -1,0 +1,11 @@
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[sim] outline loaded: outer=2000 inner=2000
+[sim] raceline supplied (F1_Pipeline_Assets/tracks/canadian_grand_prix_raceline.json); optimiser and S/F anchoring skipped - the file is already S/F-aligned
+[sim] raceline: 2162 pts, 4325 m, |κ|max=0.0999
+[sim] wrote raceline -> cache/circle_format/opt_rl.json
+  closure iter 0: v0=82.3 vN=82.3 d=0.05 T_lap=79.276s
+  closure iter 1: v0=82.3 vN=82.3 d=0.05 T_lap=78.966s
+  closure converged at iter 1
+[sim] lap: 78.966s (bang-bang) -> 79.595s (jerk-limited), +0.629s for realism
+[sim] wrote 2388 rows -> cache/circle_format/opt.csv
+[sanity] T_lap=79.60s  v=[71,315] km/h  superclip frames=134  gain_med=28.9  drop_med=49.6 km/h/s

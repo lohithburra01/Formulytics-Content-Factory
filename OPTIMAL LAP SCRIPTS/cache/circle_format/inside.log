@@ -1,0 +1,12 @@
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[sanity] FAIL: slowest-corner v 39.6 km/h outside [40, 160]
+[sim] outline loaded: outer=2000 inner=2000
+[sim] raceline supplied (cache/circle_format/canada_inside_line.json); optimiser and S/F anchoring skipped - the file is already S/F-aligned
+[sim] raceline: 2181 pts, 4276 m, |κ|max=0.3103
+[sim] wrote raceline -> cache/circle_format/inside_rl.json
+  closure iter 0: v0=81.7 vN=81.7 d=0.02 T_lap=90.146s
+  closure iter 1: v0=81.7 vN=81.7 d=0.02 T_lap=89.873s
+  closure converged at iter 1
+[sim] lap: 89.873s (bang-bang) -> 90.726s (jerk-limited), +0.853s for realism
+[sim] wrote 2722 rows -> cache/circle_format/inside.csv
+[sanity] T_lap=90.73s  v=[40,312] km/h  superclip frames=132  gain_med=30.6  drop_med=40.0 km/h/s
