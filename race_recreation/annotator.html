@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Onboard Annotator</title>
+<style>
+  :root { --bg:#111; --fg:#eee; --mut:#999; --acc:#ffcc00; --own:#00e0ff; --oth:#ff4d6d; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:13px system-ui, sans-serif; }
+  header { padding:8px 12px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  header label { color:var(--mut); }
+  input[type=text], input[type=number] { background:#222; color:var(--fg); border:1px solid #333; padding:3px 6px; width:90px; }
+  button { background:#222; color:var(--fg); border:1px solid #444; padding:4px 8px; cursor:pointer; }
+  button.on { border-color:var(--acc); color:var(--acc); }
+  #stage { position:relative; display:inline-block; }
+  video, canvas { display:block; max-width:100vw; }
+  canvas { position:absolute; left:0; top:0; cursor:crosshair; }
+  #help { color:var(--mut); padding:4px 12px; }
+  #log { font-family:monospace; white-space:pre; padding:8px 12px; color:var(--mut); max-height:30vh; overflow:auto; }
+</style>
+</head>
+<body>
+<header>
+  <input type="file" id="file" accept="video/*">
+  <label>fps <input type="number" id="fps" value="50" step="1"></label>
+  <label>onboard driver <input type="text" id="own" value="NOR"></label>
+  <label>clip start (session s) <input type="number" id="t0" value="0" step="0.001"></label>
+  <span id="time">t=0.000</span>
+  <button data-mode="own">1 own-car edges</button>
+  <button data-mode="other">2 other car</button>
+  <button data-mode="landmark">3 landmark</button>
+  <button id="save">Save frame (Enter)</button>
+  <button id="export">Export JSON</button>
+</header>
+<div id="help">
+  , / . = step 1 frame &nbsp; Shift+, / Shift+. = 10 frames &nbsp; Space = play/pause &nbsp; Backspace = undo click.
+  <b>Own-car edges:</b> click L then R track edge on a near row, then L then R on a far row (R snaps to L's row).
+  <b>Other car:</b> type driver, click its left and right rear-wheel ground contacts, then the L and R track edges (snapped to the wheel row).
+  <b>Landmark:</b> type the landmark distance along the lap (m), then click anywhere on the frame where the car crosses it.
+</div>
+<div id="stage"><video id="vid" muted></video><canvas id="cv"></canvas></div>
+<div id="log"></div>
+<script>
+const vid = document.getElementById('vid'), cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+const $ = id => document.getElementById(id);
+let mode = 'own', cur = newFrame(), frames = [], otherDriver = '', landmarkS = null;
+
+function newFrame() { return { own_rows: [], others: [], landmark_s: null, _pending: [] }; }
+function fps() { return parseFloat($('fps').value) || 50; }
+function frameNo() { return Math.round(vid.currentTime * fps()); }
+
+$('file').onchange = e => { vid.src = URL.createObjectURL(e.target.files[0]); };
+vid.onloadedmetadata = () => { cv.width = vid.videoWidth; cv.height = vid.videoHeight;
+  cv.style.width = vid.clientWidth + 'px'; cv.style.height = vid.clientHeight + 'px'; draw(); };
+window.onresize = () => { cv.style.width = vid.clientWidth + 'px'; cv.style.height = vid.clientHeight + 'px'; };
+vid.ontimeupdate = () => { $('time').textContent = `t=${vid.currentTime.toFixed(3)} f=${frameNo()}`; };
+
+document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => setMode(b.dataset.mode));
+function setMode(m) {
+  mode = m; cur._pending = [];
+  if (m === 'other') otherDriver = (prompt('Other car driver code (e.g. PIA)', otherDriver) || otherDriver).toUpperCase();
+  if (m === 'landmark') { const s = prompt('Landmark distance along lap, m', landmarkS ?? ''); landmarkS = s === null ? null : parseFloat(s); }
+  document.querySelectorAll('[data-mode]').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
+  draw();
+}
+setMode('own');
+
+function px(e) { const r = cv.getBoundingClientRect();
+  return [ (e.clientX - r.left) * cv.width / r.width, (e.clientY - r.top) * cv.height / r.height ]; }
+
+cv.onclick = e => {
+  let [u, v] = px(e); const p = cur._pending;
+  if (mode === 'own') {
+    if (p.length % 2 === 1) v = p[p.length - 1][1];          // R snaps to L's row
+    p.push([u, v]);
+    if (p.length === 2 || p.length === 4) cur.own_rows.push([p[p.length - 2], p[p.length - 1]]);
+    if (p.length === 4) cur._pending = [];
+  } else if (mode === 'other') {
+    if (p.length >= 2) v = (p[0][1] + p[1][1]) / 2;           // edges snap to wheel row
+    p.push([u, v]);
+    if (p.length === 4) {
+      cur.others.push({ driver: otherDriver, wheel_left: p[0], wheel_right: p[1], edge_left: p[2], edge_right: p[3] });
+      cur._pending = [];
+    }
+  } else if (mode === 'landmark' && landmarkS !== null) {
+    cur.landmark_s = landmarkS;
+  }
+  draw();
+};
+
+function save() {
+  const { _pending, ...f } = cur;
+  if (!f.own_rows.length && !f.others.length && f.landmark_s === null) return;
+  f.frame = frameNo(); f.t_session = +$('t0').value + vid.currentTime;
+  frames = frames.filter(x => x.frame !== f.frame).concat([f]).sort((a, b) => a.frame - b.frame);
+  log(`saved f=${f.frame} own_rows=${f.own_rows.length} others=${f.others.map(o => o.driver).join(',')} lm=${f.landmark_s}`);
+  cur = newFrame(); draw();
+}
+$('save').onclick = save;
+
+$('export').onclick = () => {
+  const out = { own_driver: $('own').value.toUpperCase(), fps: fps(), width: cv.width, height: cv.height,
+                clip_start_session_s: +$('t0').value, frames };
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' }));
+  a.download = `${out.own_driver}_clicks.json`; a.click();
+};
+
+function step(n) { vid.pause(); vid.currentTime = Math.max(0, (frameNo() + n) / fps() + 1e-4); cur = newFrame(); setTimeout(draw, 50); }
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT') return;
+  if (e.key === ',' || e.key === '<') step(e.shiftKey ? -10 : -1);
+  else if (e.key === '.' || e.key === '>') step(e.shiftKey ? 10 : 1);
+  else if (e.key === ' ') { e.preventDefault(); vid.paused ? vid.play() : vid.pause(); }
+  else if (e.key === 'Enter') save();
+  else if (e.key === 'Backspace') { cur._pending.pop(); draw(); }
+  else if (e.key === '1') setMode('own'); else if (e.key === '2') setMode('other'); else if (e.key === '3') setMode('landmark');
+});
+
+function dot([u, v], c) { ctx.fillStyle = c; ctx.beginPath(); ctx.arc(u, v, 5, 0, 7); ctx.fill(); }
+function row(v, c) { ctx.strokeStyle = c; ctx.setLineDash([6, 6]); ctx.beginPath(); ctx.moveTo(0, v); ctx.lineTo(cv.width, v); ctx.stroke(); ctx.setLineDash([]); }
+function draw() {
+  ctx.clearRect(0, 0, cv.width, cv.height); ctx.lineWidth = 2;
+  cur.own_rows.flat().forEach(p => dot(p, getComputedStyle(document.body).getPropertyValue('--own')));
+  cur.others.forEach(o => [o.wheel_left, o.wheel_right, o.edge_left, o.edge_right].forEach(p => dot(p, '#ff4d6d')));
+  cur._pending.forEach(p => dot(p, '#ffcc00'));
+  const p = cur._pending;
+  if (mode === 'own' && p.length % 2 === 1) row(p[p.length - 1][1], '#00e0ff');
+  if (mode === 'other' && p.length >= 2) row((p[0][1] + p[1][1]) / 2, '#ff4d6d');
+  if (cur.landmark_s !== null) { ctx.fillStyle = '#ffcc00'; ctx.font = '28px sans-serif'; ctx.fillText(`landmark s=${cur.landmark_s} m`, 20, 40); }
+}
+function log(s) { $('log').textContent = s + '\n' + $('log').textContent; }
+</script>
+</body>
+</html>
