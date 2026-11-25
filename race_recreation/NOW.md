@@ -29,3 +29,8 @@ Next: user supplies one overtake clip/timestamps; build annotator prototype + va
 - LIVE stream is snapped too: decoded 2024 British GP live recording, median 0.0 cm lateral spread (diagnostic only). 2026 live recording NOT tested.
 - "Lateral" on mini-maps = rendering effect (12 m/px). Only richer feed: Sportradar/ALT Sports Data commercial betting gRPC (x/y/z cm + yaw), snapping unverified.
 - => true lateral only from onboard video (annotator plan above). Waiting on user's link/screenshot of the project they saw.
+
+## 2026-11-26 BUILD STATE (user decided: extract positions from video; no alternatives)
+- SPEC.md = plan + status. VIDEO_EXTRACTION_RESEARCH.md = method research (FIA cam geometry, DRM capture, sync).
+- Built + tested (16 pass, `python -m pytest -q tests` in this folder): vidpos/ camera, observe, track, fuse, clicks, homography; annotator.html (open in browser, load clip).
+- Next: CLI -> CSV for Blender; broadcast mode in annotator; speed fill; user records one real overtake for validation.

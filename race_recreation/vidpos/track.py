@@ -31,3 +31,15 @@ class Track:
         c = self.xy[i] + a * (self.xy[i + 1] - self.xy[i])
         w = self.width[i] + a * (self.width[i + 1] - self.width[i])
         return c + (0.5 - fraction) * w * self.left[i]
+
+    def project(self, xy):
+        """World point -> (s, fraction). Nearest point on the centreline."""
+        p = np.asarray(xy, float)
+        a, b = self.xy[:-1], self.xy[1:]
+        d = b - a
+        t = np.clip(np.einsum("ij,ij->i", p - a, d) / (self.seg_len ** 2), 0, 1)
+        foot = a + t[:, None] * d
+        i = int(np.argmin(np.linalg.norm(p - foot, axis=1)))
+        lat = float(np.dot(p - foot[i], self.left[i]))   # + = left of centre
+        w = self.width[i] + t[i] * (self.width[i + 1] - self.width[i])
+        return float(self.s[i] + t[i] * self.seg_len[i]), 0.5 - lat / w
