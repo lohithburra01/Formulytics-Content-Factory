@@ -34,3 +34,9 @@ Next: user supplies one overtake clip/timestamps; build annotator prototype + va
 - SPEC.md = plan + status. VIDEO_EXTRACTION_RESEARCH.md = method research (FIA cam geometry, DRM capture, sync).
 - Built + tested (16 pass, `python -m pytest -q tests` in this folder): vidpos/ camera, observe, track, fuse, clicks, homography; annotator.html (open in browser, load clip).
 - Next: CLI -> CSV for Blender; broadcast mode in annotator; speed fill; user records one real overtake for validation.
+
+## 2026-11-26 user rejected my own annotator/geometry (no undo, untried on real footage). Research-only mode.
+PROVEN_METHODS_RESEARCH.md: no existing motorsport video->track-position tool found. Proven options from other fields:
+1 Kinovea perspective grid / click homography (PLoS ONE 2019 validation); 2 Geo-trax/Stabilo aerial-to-satellite (0.24-0.65 m vs RTK, static drone);
+3 fSpy + Blender (freeze frames); 4 Blender camera solve; 5 Kinovea camera-motion (panning).
+Next: user picks which proven tool to try first on a real F1 TV clip.
