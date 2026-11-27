@@ -1,0 +1,43 @@
+[optbike] apex penalty on 17 corners at [790, 912, 1090, 1344, 1719, 1876, 1997, 2188, 2594, 2785, 2938, 3148, 3779, 3950, 4179, 4507, 4955]
+[optbike] 2710 stations, 226 knots, corridor median 11.0 m
+[optbike] base 247.359s
+[optbike] step 2.0 sweep 0: 186.356s (-61.003) acc 5 t 8s
+[optbike] step 2.0 sweep 1: 146.879s (-100.479) acc 6 t 9s
+[optbike] step 2.0 sweep 2: 136.042s (-111.317) acc 6 t 10s
+[optbike] step 2.0 sweep 3: 122.141s (-125.218) acc 6 t 11s
+[optbike] step 2.0 sweep 4: 119.871s (-127.488) acc 4 t 12s
+[optbike] step 2.0 sweep 5: 118.335s (-129.023) acc 3 t 13s
+[optbike] step 2.0 sweep 6: 117.598s (-129.761) acc 3 t 14s
+[optbike] step 2.0 sweep 7: 117.522s (-129.837) acc 2 t 15s
+[optbike] step 2.0 sweep 8: 117.082s (-130.276) acc 1 t 16s
+[optbike] step 2.0 sweep 9: 115.420s (-131.938) acc 2 t 17s
+[optbike] step 2.0 sweep 10: 115.405s (-131.953) acc 1 t 18s
+[optbike] step 2.0 sweep 11: 115.010s (-132.348) acc 1 t 19s
+[optbike] step 2.0 sweep 12: 115.010s (-132.349) acc 1 t 20s
+[optbike] step 1.0 sweep 0: 114.308s (-133.050) acc 9 t 22s
+[optbike] step 1.0 sweep 1: 113.492s (-133.866) acc 4 t 23s
+[optbike] step 1.0 sweep 2: 113.299s (-134.060) acc 2 t 24s
+[optbike] step 1.0 sweep 3: 113.055s (-134.303) acc 1 t 25s
+[optbike] step 1.0 sweep 4: 112.919s (-134.440) acc 1 t 26s
+[optbike] step 1.0 sweep 5: 112.733s (-134.625) acc 1 t 27s
+[optbike] step 0.5 sweep 0: 112.161s (-135.197) acc 21 t 29s
+[optbike] step 0.5 sweep 1: 111.615s (-135.744) acc 15 t 30s
+[optbike] step 0.5 sweep 2: 111.485s (-135.874) acc 9 t 31s
+[optbike] step 0.5 sweep 3: 111.446s (-135.913) acc 4 t 32s
+[optbike] step 0.5 sweep 4: 111.408s (-135.951) acc 2 t 33s
+[optbike] step 0.5 sweep 5: 111.389s (-135.970) acc 1 t 35s
+[optbike] step 0.5 sweep 6: 111.378s (-135.981) acc 1 t 36s
+[optbike] step 0.25 sweep 0: 111.066s (-136.293) acc 31 t 38s
+[optbike] step 0.25 sweep 1: 110.782s (-136.577) acc 24 t 39s
+[optbike] step 0.25 sweep 2: 110.668s (-136.690) acc 19 t 40s
+[optbike] step 0.25 sweep 3: 110.632s (-136.726) acc 11 t 41s
+[optbike] step 0.25 sweep 4: 110.604s (-136.755) acc 1 t 42s
+[optbike] step 0.25 sweep 5: 110.582s (-136.776) acc 6 t 43s
+[optbike] step 0.25 sweep 6: 110.568s (-136.791) acc 6 t 44s
+[optbike] step 0.25 sweep 7: 110.555s (-136.803) acc 2 t 45s
+[optbike] step 0.25 sweep 8: 110.523s (-136.836) acc 1 t 47s
+[optbike] step 0.25 sweep 9: 110.512s (-136.846) acc 1 t 48s
+[optbike] step 0.25 sweep 10: 110.489s (-136.870) acc 2 t 49s
+[optbike] step 0.25 sweep 11: 110.481s (-136.877) acc 1 t 50s
+[optbike] apex gaps 790:0.23 912:0.17 1091:0.10 1344:0.22 1719:0.06 1877:0.03 1997:0.06 2189:0.15 2594:0.11 2786:0.08 2939:0.01 3148:-0.00 3779:0.33 3950:0.25 4180:0.14 4508:0.24 4955:0.03 pure lap 108.165s
+[optbike] done: 110.481s (base 247.359), viol 0.001 m
