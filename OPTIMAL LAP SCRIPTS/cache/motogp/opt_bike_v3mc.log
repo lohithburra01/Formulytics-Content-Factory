@@ -1,0 +1,33 @@
+[optbike3] apex penalty on 19 corners at [669, 790, 912, 1096, 1338, 1728, 1884, 2177, 2334, 2596, 2795, 2933, 3150, 3397, 3773, 3975, 4166, 4501, 4955]
+[optbike3] 2710 stations, 226 knots, corridor median 11.4 m
+[optbike3] base 269.300s
+[optbike3] step 2.0 sweep 0: 192.193s (-77.107) acc 17 t 13s
+[optbike3] step 2.0 sweep 1: 155.684s (-113.616) acc 14 t 20s
+[optbike3] step 2.0 sweep 2: 146.226s (-123.074) acc 10 t 26s
+[optbike3] step 2.0 sweep 3: 142.704s (-126.596) acc 9 t 33s
+[optbike3] step 2.0 sweep 4: 136.724s (-132.576) acc 8 t 39s
+[optbike3] step 2.0 sweep 5: 135.772s (-133.528) acc 6 t 45s
+[optbike3] step 2.0 sweep 6: 135.172s (-134.128) acc 3 t 52s
+[optbike3] step 2.0 sweep 7: 135.001s (-134.299) acc 1 t 58s
+[optbike3] step 1.0 sweep 0: 130.162s (-139.138) acc 20 t 71s
+[optbike3] step 1.0 sweep 1: 128.719s (-140.581) acc 8 t 78s
+[optbike3] step 1.0 sweep 2: 128.552s (-140.748) acc 3 t 84s
+[optbike3] step 1.0 sweep 3: 128.438s (-140.862) acc 2 t 91s
+[optbike3] step 1.0 sweep 4: 128.367s (-140.933) acc 1 t 97s
+[optbike3] step 0.5 sweep 0: 126.333s (-142.967) acc 22 t 110s
+[optbike3] step 0.5 sweep 1: 125.536s (-143.764) acc 18 t 117s
+[optbike3] step 0.5 sweep 2: 124.399s (-144.901) acc 16 t 123s
+[optbike3] step 0.5 sweep 3: 123.436s (-145.864) acc 10 t 130s
+[optbike3] step 0.5 sweep 4: 123.146s (-146.154) acc 6 t 136s
+[optbike3] step 0.5 sweep 5: 122.775s (-146.525) acc 5 t 142s
+[optbike3] step 0.5 sweep 6: 122.432s (-146.868) acc 6 t 147s
+[optbike3] step 0.5 sweep 7: 122.369s (-146.931) acc 2 t 152s
+[optbike3] step 0.5 sweep 8: 122.350s (-146.950) acc 1 t 157s
+[optbike3] step 0.25 sweep 0: 121.577s (-147.723) acc 26 t 168s
+[optbike3] step 0.25 sweep 1: 121.165s (-148.135) acc 19 t 173s
+[optbike3] step 0.25 sweep 2: 120.886s (-148.414) acc 13 t 178s
+[optbike3] step 0.25 sweep 3: 120.736s (-148.564) acc 11 t 183s
+[optbike3] step 0.25 sweep 4: 120.567s (-148.733) acc 10 t 188s
+[optbike3] step 0.25 sweep 5: 120.526s (-148.774) acc 5 t 193s
+[optbike3] step 0.25 sweep 6: 120.496s (-148.804) acc 5 t 199s
+[optbike3] step 0.25 sweep 7: 120.486s (-148.814) acc 3 t 204s
