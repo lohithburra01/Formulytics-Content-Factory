@@ -184,6 +184,17 @@ TRACKS: dict[str, dict] = {
         # ~620 m ASL: rho_isa ~1.154. Street circuit (walls) -> wall-safe inset.
         altitude_m=620.0, length_m=6201.0, inset=1.0,
     ),
+    "qatar": dict(
+        # Lusail_International_Circuit_2023.svg (user, 2026-11-27): road = black stroke-10 path2406, parse copy
+        # cache/qatar/lusail_parse.svg (39 Beziers, 2.4 seg/turn MARGINAL). CLOCKWISE = engine direction, no mirror.
+        # S/F rolled to the SVG's chequered flag (cache/qatar/_place_sf.py).
+        outline=_p("F1_Pipeline_Assets/tracks/qatar_grand_prix_outline.json"),
+        # 2025 Q, PIA 1:19.387 (the real pole), F1IH trace fetched 2026-11-27 (OpenF1 live-locked).
+        csv25=_p("F1_Pipeline_Assets/exports/reference_2025_qatar_q.csv"),
+        csv26=None,
+        kind26=None, country="Qatar", circuit="Lusail",
+        altitude_m=10.0, length_m=5419.0,
+    ),
 }
 
 

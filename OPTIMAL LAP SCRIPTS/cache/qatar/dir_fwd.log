@@ -1,0 +1,30 @@
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[sim] outline loaded: outer=2000 inner=2000
+[sim] corridor widths: r=[4.21,5.06] l=[4.21,5.06]
+[iqp] sparse IQP, up to 30 iters at N=800
+  iter 0: max|a|=3.914 mean|a|=2.494 (21.56s)
+  iter 1: max|a|=2.701 mean|a|=1.358 (21.49s)
+  iter 2: max|a|=1.381 mean|a|=0.699 (21.10s)
+  iter 3: max|a|=0.824 mean|a|=0.359 (23.19s)
+  iter 4: max|a|=0.476 mean|a|=0.189 (21.88s)
+  iter 5: max|a|=0.351 mean|a|=0.106 (21.21s)
+  iter 6: max|a|=0.270 mean|a|=0.064 (19.15s)
+  iter 7: max|a|=0.230 mean|a|=0.042 (11.51s)
+  iter 8: max|a|=0.209 mean|a|=0.030 (8.31s)
+  iter 9: max|a|=0.196 mean|a|=0.023 (7.93s)
+  converged at iter 9
+[iqp] 2680 pts, 5361 m, converged=True
+[sim] IQP seed alpha_seed: max|a|=4.32m
+[sim] J_max=12.0 unwind×3.0 α-reg active on 510/800 straight stations
+[sim] refinement slack: max=1.27e-03 (555/800 stations relaxed)
+[sim] adaptive de-wobble: 661/2681 stations apex-preserved (R<~121 m)
+[sim] |κ|max: 0.0386 (IQP seed) → 0.0448 (refined)
+[sim] raceline: 2681 pts, 5362 m, |κ|max=0.0448
+[sim] S/F line at raceline idx 5/2681 (frac 0.2%, |κ|=0.0001) — reference_2025_qatar_q.csv x-corr peak=1539
+[sim] wrote raceline -> cache/qatar/dir_fwd.json
+  closure iter 0: v0=82.4 vN=82.3 d=0.06 T_lap=89.773s
+  closure iter 1: v0=82.4 vN=82.3 d=0.06 T_lap=89.101s
+  closure converged at iter 1
+[sim] lap: 89.101s (bang-bang) -> 89.765s (jerk-limited), +0.664s for realism
+[sim] wrote 2693 rows -> cache/qatar/dir_fwd.csv
+[sanity] T_lap=89.76s  v=[89,317] km/h  superclip frames=135  gain_med=30.5  drop_med=50.2 km/h/s
