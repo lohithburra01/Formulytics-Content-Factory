@@ -1,3 +1,34 @@
+# >>> MOTOGP vs F1 LUSAIL "SECTION CHASE" (2026-11-27) - RENDERED <<<
+- DONE: motogp_vs_f1_qatar_2026.mp4 (2459 fr, 82 s). CAR_PNG=Screenshot_2026-11-27_163606-removebg-preview.png, BIKE_PNG=2025-12-17_Panigale-V4-MM93-MY26-Model-Menu-780x430.png (repo root). Check strip cache/motogp/final_strip.png. Awaiting user review.
+- 2026-11-27 LATE: user rejected the real-curvature bike line (sat in the centre 83% of the lap). Final video RE-RENDERED on the
+  earlier optimiser bike line cache/motogp/bike_v2_rl.json (user's choice, "similar to F1"): _export_real_bike.py bike_v2_rl.json (now takes
+  the line as argv) -> tracks/qatar_motogp_raceline.json. Backups: cache/motogp/backup_* (real2 line/csv/video). Frames: final_strip_v2line.png.
+  Side work (unused): bike_model.py + _fit_bike_model.py (uniform params from onboard, roll-rate limit), _opt_line_bike_v3.py, _mincurv_init.py;
+  from the centreline the coordinate optimiser stalls near the centre with this bike model (bike_v3/v3norr/v4). User: NEVER seed/use the F1 line for the bike.
+- RENDER: set CAR_PNG=... & set BIKE_PNG=... & make_motogp_vs_f1_qatar.bat -> motogp_vs_f1_qatar_2026.mp4
+  (set FRAMES=150,225 for stills only -> cache/motogp/chase_fNNNNN.png). Verified end to end with placeholders.
+- Spec (user-approved): follow ONLY the F1 car (Qatar optimal, label 1:20.362); bike re-spawns level before each F1 braking
+  zone (sections 0,880,1450,1950,2300,2700,3450,3950,4600 m; fade-in 0.4 s); NO captions/gap; v3 look; PNG photos above
+  the HUD columns (PHOTO_CY 915, 220x110). Labels "MOTOGP · BEZZECCHI" / "F1 2026 · OPTIMAL" (UTF-8 batch + chcp 65001).
+- BIKE = REAL: BEZ 2026 Q pole 1:50.028 official free onboard (pulselive JSON -> DASH, cache/motogp/dl_onboard/). HUD speed+lean
+  read by glyph templates (_hud_extract/_hud_read/_hud_clean -> bike_pole_trace.csv). In the video the bike MOVES ON HIS REAL
+  speed/time (_export_real_bike.py -> exports/motogp_bez_2026_lusail_real.csv) along a line fitted to his REAL curvature
+  g*tan(lean)/v^2 (_real_curvature.py, lean at face value D=0; _opt_line_bike_real.py from centreline, every 8, smooth 0.0005
+  -> bike_real2_rl.json -> tracks/qatar_motogp_raceline.json; 5377 m vs official 5380). Lines PNG cache/motogp/lines_f1_vs_bike_v3.png:
+  2.8 m mean / 10.6 m max from the F1 line (user insisted lines must differ - v1 optimiser line was ~identical, rejected).
+  T1/T6/T16 can't reach the real 23-48 m apex radii inside the SVG road (stop at 52-58 m).
+- Physics model (validation only now): cache/motogp/bike_sim.py QSS g-g-v; on the real line, uniform grip, P/m pinned 970 W/kg:
+  110.85 s, corr 0.979. Older optimiser-line artefacts (bike_opt_v1, *_FINAL.json, AY_MAP fits) kept, not used.
+
+# >>> QATAR / LUSAIL 2026 (2026-11-27, pre-FP1) <<<
+- make_qatar_2026_lap.bat -> qatar_grand_prix_2026_optimal_lap.mp4 (zoom 28, label 80.362 (user: sim 79.935 too fast vs 2025 record 79.387; x1.0123 Mexico real ratio; backup cache/qatar/optimal_lap_label79935_backup.mp4), no elevation panel). Review: cache/qatar/line_v1.png, speed_v1.png.
+- SVG Lusail_International_Circuit_2023.svg: user said road path is named "maintrack" but the saved file has no such id -> road = black stroke-10 path2406
+  (parse copy cache/qatar/lusail_parse.svg, 2.4 seg/turn MARGINAL). Chrome headless render cache/qatar/svg_render.png shows flag + arrow: S/F on bottom straight, CLOCKWISE (no mirror).
+  S/F rolled to flag: cache/qatar/_place_sf.py. Registry key "qatar" added.
+- Ref 2025 Q pole PIA 79.387 via F1IH (OpenF1 live-locked; cache/qatar/_fetch_ref_f1ih.py <year> <session>). 2026 FP1 had no laps yet at build time.
+- Line = apex-touch optimiser on centreline base (gaps <=0.38 m, 0 off-track). Knobs refit on line: cda 0.627 cl 4.85 rho 1.2238 + SUPERCLIP_MEASURED + MU_LONG 2.1 + GRIP_MAP (12 corners within 1 km/h of 2025 x transfer).
+  Sim 79.935 = +0.55 s vs 2025 pole (just under the +0.8% band floor 80.02). Next: compare with real 2026 Q.
+
 # >>> FACEBOOK 500 SERIES (2026-11-23) <<<
 - Plan + table + per-video log: FACEBOOK 500/PLAN.md, FACEBOOK 500/table/TABLE.md. $500 payout: >=6 videos >=1 min w/ 50k views by ~11-30.
 - 9 videos BUILT + committed (legend Q lap vs REAL 2026 Q pole, own lines): Monaco(NOR25), Silverstone, Spa, Hungary, Austria, Monza, Canada, Zandvoort, Catalunya.
