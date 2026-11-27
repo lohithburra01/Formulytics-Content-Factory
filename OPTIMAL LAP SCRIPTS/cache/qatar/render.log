@@ -1,0 +1,67 @@
+=== Sim on the apex-touch line ===
+[calibrate] overrides applied from D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\calibration\vehicle_calibration.json
+[sim] car overrides: CDA_STRAIGHT=0.627 CL_CORNER=4.850 RHO=1.2238
+[sim] MU_LONG override 2.100
+[sim] outline loaded: outer=2000 inner=2000
+[sim] raceline supplied (D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\qatar\opt_rl.json); optimiser and S/F anchoring skipped - the file is already S/F-aligned
+[sim] raceline: 2710 pts, 5344 m, |κ|max=0.0331
+[sim] wrote raceline -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\tracks\qatar_grand_prix_raceline.json
+[sim] GRIP_MAP applied: 746:846:1.0365;1066:1166:1.0983;1701:1801:1.0399;1857:1957:1.2205;2137:2237:0.9617;2535:2635:1.0104;2871:2971:0.9639;3085:3185:1.0760;3911:4011:0.9857;4134:4234:1.0119;4469:4569:0.9859;4876:4976:1.0102
+  closure iter 0: v0=84.6 vN=84.6 d=0.06 T_lap=80.179s
+  closure iter 1: v0=84.6 vN=84.6 d=0.06 T_lap=79.434s
+  closure converged at iter 1
+[sim] lap: 79.434s (bang-bang) -> 79.969s (jerk-limited), +0.535s for realism
+[sim] wrote 2400 rows -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\F1_Pipeline_Assets\exports\qatar_2026_synthetic.csv
+[sanity] T_lap=79.97s  v=[95,329] km/h  superclip frames=292  gain_med=23.2  drop_med=40.4 km/h/s
+=== Render (zoom 28) ===
+[load] outer=2000 pts, inner=2000 pts
+[telemetry] 2400 samples, lap_time=79.935s, v=[95,329] km/h, soc=yes, mode=yes
+[kerbs] outer=839 corner zones, inner=798 corner zones
+[corridor.iqp] widths: right=[4.21,5.06]  left=[4.21,5.06]
+[raceline] loaded precomputed: 2710 pts, track_length=5344 m
+[align] synthetic CSV detected — alignment skipped
+[diag] raceline X[-594,685] Y[-581,346]
+[diag] visual   X[-604,696] Y[-585,357]
+[render] 2399 frames at 30fps (79.94s)
+  frame 60/2399
+  frame 120/2399
+  frame 180/2399
+  frame 240/2399
+  frame 300/2399
+  frame 360/2399
+  frame 420/2399
+  frame 480/2399
+  frame 540/2399
+  frame 600/2399
+  frame 660/2399
+  frame 720/2399
+  frame 780/2399
+  frame 840/2399
+  frame 900/2399
+  frame 960/2399
+  frame 1020/2399
+  frame 1080/2399
+  frame 1140/2399
+  frame 1200/2399
+  frame 1260/2399
+  frame 1320/2399
+  frame 1380/2399
+  frame 1440/2399
+  frame 1500/2399
+  frame 1560/2399
+  frame 1620/2399
+  frame 1680/2399
+  frame 1740/2399
+  frame 1800/2399
+  frame 1860/2399
+  frame 1920/2399
+  frame 1980/2399
+  frame 2040/2399
+  frame 2100/2399
+  frame 2160/2399
+  frame 2220/2399
+  frame 2280/2399
+  frame 2340/2399
+  frame 2399/2399
+[render] saved -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\qatar_grand_prix_2026_optimal_lap.mp4
+Done. -> D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\qatar_grand_prix_2026_optimal_lap.mp4

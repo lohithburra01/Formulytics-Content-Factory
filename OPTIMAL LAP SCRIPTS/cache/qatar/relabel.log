@@ -1,0 +1,50 @@
+[load] outer=2000 pts, inner=2000 pts
+[telemetry] 2400 samples, lap_time=79.935s, v=[95,329] km/h, soc=yes, mode=yes
+[kerbs] outer=839 corner zones, inner=798 corner zones
+[corridor.iqp] widths: right=[4.21,5.06]  left=[4.21,5.06]
+[raceline] loaded precomputed: 2710 pts, track_length=5344 m
+[align] synthetic CSV detected — alignment skipped
+[diag] raceline X[-594,685] Y[-581,346]
+[diag] visual   X[-604,696] Y[-585,357]
+[render] 2399 frames at 30fps (79.94s)
+  frame 60/2399
+  frame 120/2399
+  frame 180/2399
+  frame 240/2399
+  frame 300/2399
+  frame 360/2399
+  frame 420/2399
+  frame 480/2399
+  frame 540/2399
+  frame 600/2399
+  frame 660/2399
+  frame 720/2399
+  frame 780/2399
+  frame 840/2399
+  frame 900/2399
+  frame 960/2399
+  frame 1020/2399
+  frame 1080/2399
+  frame 1140/2399
+  frame 1200/2399
+  frame 1260/2399
+  frame 1320/2399
+  frame 1380/2399
+  frame 1440/2399
+  frame 1500/2399
+  frame 1560/2399
+  frame 1620/2399
+  frame 1680/2399
+  frame 1740/2399
+  frame 1800/2399
+  frame 1860/2399
+  frame 1920/2399
+  frame 1980/2399
+  frame 2040/2399
+  frame 2100/2399
+  frame 2160/2399
+  frame 2220/2399
+  frame 2280/2399
+  frame 2340/2399
+  frame 2399/2399
+[render] saved -> qatar_grand_prix_2026_optimal_lap.mp4
