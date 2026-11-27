@@ -1,0 +1,7 @@
+[autofit] qatar it0: cda=0.750 cl=4.600 lap=85.08s vtop=322.4 (f1=-7.0) tier[v25>170] f2=-32.1
+[autofit] qatar it1: cda=0.703 cl=5.000 lap=83.13s vtop=327.2 (f1=-2.2) tier[v25>170] f2=-16.5
+[autofit] qatar it2: cda=0.681 cl=5.425 lap=81.14s vtop=329.8 (f1=+0.4) tier[v25>170] f2=-12.2
+[autofit] qatar it3: cda=0.684 cl=6.225 lap=78.39s vtop=330.4 (f1=+1.0) tier[v25>170] f2=-5.0  RAIL-VIOLATION
+[autofit] qatar it4: cda=0.679 cl=6.075 lap=78.81s vtop=330.8 (f1=+1.4) tier[v25>170] f2=-8.7  RAIL-VIOLATION
+[autofit] qatar: converged=False cda=0.681 cl=5.425 lap=81.14s  low-speed residual median=+0.4 (reported, not fitted)
+[autofit] wrote D:\f1_hot_lap\OPTIMAL LAP SCRIPTS\cache\autofit_qatar.json
