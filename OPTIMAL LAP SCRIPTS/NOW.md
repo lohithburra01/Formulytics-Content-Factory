@@ -1,4 +1,13 @@
-# >>> MOTOGP vs F1 LUSAIL "SECTION CHASE" (2026-11-27) - RENDERED <<<
+# >>> QATAR 2026 Q TOP-5 LAP COMPARISON (2026-11-29) - RENDERED, awaiting user review <<<
+- LAP COMPARISON/make_qatar_2026_q_top5.bat -> qatar_grand_prix_2026_q_top5.mp4 (RUS 1:21.695, ANT, NOR, PIA, VER; 2529 fr, zoom 32, rings inward).
+  Script optimal_x_quali_topn.py (--lines map, --shared-line). Lines: RUS/ANT/NOR/VER_manual in lines/qatar_grand_prix/per_driver, PIA = shipped line.
+  Recipe F1_Pipeline_Assets/tracks/qatar_grand_prix_lapcomp.json (new). Shared-rail version: make_qatar_2026_q_top5_shared_line.bat. NOT committed.
+
+# >>> MOTOGP vs F1 LUSAIL "SECTION CHASE" (2026-11-27) - DONE, awaiting user feedback <<<
+- STATUS 2026-11-27 end: video motogp_vs_f1_qatar_2026.mp4 rendered on optimiser bike line bike_v2_rl.json (user's pick). Nothing open
+  unless user asks for changes. Do NOT seed/use the F1 line for the bike; do not invent new search methods without asking.
+- GIT: all work committed in team repo (16 topic commits) and synced to personal repo main = 274093ac (last synced team commit cbf10747).
+  Uncommitted on purpose: videos, caches, render frames, Panigale/Red Bull PNGs, cache/motogp/_opt_line_bike_v3g.py (never ran).
 - DONE: motogp_vs_f1_qatar_2026.mp4 (2459 fr, 82 s). CAR_PNG=Screenshot_2026-11-27_163606-removebg-preview.png, BIKE_PNG=2025-12-17_Panigale-V4-MM93-MY26-Model-Menu-780x430.png (repo root). Check strip cache/motogp/final_strip.png. Awaiting user review.
 - 2026-11-27 LATE: user rejected the real-curvature bike line (sat in the centre 83% of the lap). Final video RE-RENDERED on the
   earlier optimiser bike line cache/motogp/bike_v2_rl.json (user's choice, "similar to F1"): _export_real_bike.py bike_v2_rl.json (now takes
