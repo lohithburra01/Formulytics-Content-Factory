@@ -1,0 +1,26 @@
+{
+  "track_name": "Qatar Grand Prix",
+  "outline": "F1_Pipeline_Assets/tracks/qatar_grand_prix_outline.json",
+  "raceline": "F1_Pipeline_Assets/tracks/qatar_grand_prix_raceline.json",
+  "zoom": 28,
+  "note": "Qatar 2026 (2026-11-29): apex-touch optimiser on smoothed centreline base cache/qatar/cbase.json, as the shipped line (cache/qatar/opt.log), driving the shipped calibrated car (make_qatar_2026_lap.bat knobs + env). Clockwise, no mirror.",
+  "optimiser": {
+    "script": "cache/bahrain/_opt_line_2026.py",
+    "mirror": false,
+    "env": {
+      "SUPERCLIP_MEASURED": "1",
+      "MU_LONG": "2.1",
+      "GRIP_MAP": "746:846:1.0365;1066:1166:1.0983;1701:1801:1.0399;1857:1957:1.2205;2137:2237:0.9617;2535:2635:1.0104;2871:2971:0.9639;3085:3185:1.0760;3911:4011:0.9857;4134:4234:1.0119;4469:4569:0.9859;4876:4976:1.0102"
+    },
+    "cda": 0.627,
+    "cl": 4.85,
+    "margin": 0.3,
+    "args": [
+      "--base", "cache/qatar/cbase.json",
+      "--outline", "F1_Pipeline_Assets/tracks/qatar_grand_prix_outline.json",
+      "--rho", "1.2238",
+      "--apex-w", "1.5",
+      "--init-knots", "cache/qatar/cbase_knots.npy"
+    ]
+  }
+}
